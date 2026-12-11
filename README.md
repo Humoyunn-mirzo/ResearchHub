@@ -104,6 +104,18 @@ Instead of building on the server, pull images from GitHub Container Registry:
 
 > Images are built by GitHub Actions on push to `main`. Ensure at least one push has completed before pulling.
 
+### HTTPS certificate
+nginx won't start without a certificate. On a new server, point the domain at it, open port 80, and run this **before** starting the app:
+```
+apt install certbot
+mkdir -p /var/www/certbot
+certbot certonly --standalone -d usp.uz
+```
+Once the app is running and ports 80 and 443 are public, switch to automatic renewal without downtime:
+```
+certbot reconfigure --cert-name usp.uz --webroot -w /var/www/certbot --deploy-hook "docker exec nginx nginx -s reload"
+```
+
 ### Restoring data on a new server
 `db-init/` creates the non-superuser `DB_USER` only when the database volume is empty. Restore a reviewed, plain SQL dump (`pg_dump --no-owner --no-acl`) **before** starting the app:
 ```
