@@ -109,13 +109,12 @@ Instead of building on the server, pull images from GitHub Container Registry:
 
 | File | What it adds |
 |---|---|
-| `compose.live.yaml` | Restarts everything after a crash or reboot |
 | `compose.demo.yaml` | Sample universities, professors, students and projects. Nobody can log in to the sample accounts |
 | `compose.private.yaml` | Takes the site off the internet: plain HTTP, reachable only through an SSH tunnel |
 
 To use any of them, list the files you want in the server's `.env`, separated by `:`, with `compose.prod.yaml` first. For example, a public demo:
 ```
-COMPOSE_FILE=compose.prod.yaml:compose.live.yaml:compose.demo.yaml
+COMPOSE_FILE=compose.prod.yaml:compose.demo.yaml
 ```
 Then run `docker compose up -d`, **without** `-f`, which would ignore that line.
 
