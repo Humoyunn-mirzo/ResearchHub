@@ -1,0 +1,31 @@
+# Optional, on top of compose.prod.yaml: fills the site with sample data
+services:
+  demo-seed:
+    image: postgres:16
+    container_name: demo-seed
+    depends_on:
+      db:
+        condition: service_healthy
+      backend:
+        condition: service_started
+    environment:
+      PGHOST: db
+      PGDATABASE: appdb
+      PGUSER: ${DB_USER:?set DB_USER in .env}
+      PGPASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
+    volumes:
+      - ./demo/seed.sql:/seed.sql:ro
+    entrypoint: ["/bin/sh", "-c"]
+    # Waits up to 3 minutes for the backend to create the tables
+    command:
+      - |
+        for i in $$(seq 90); do
+          if [ "$$(psql -Atc "SELECT 1 FROM flyway_schema_history WHERE version = '10' AND success" 2>/dev/null)" = 1 ]; then
+            exec psql -q -v ON_ERROR_STOP=1 -f /seed.sql
+          fi
+          sleep 2
+        done
+        echo "The database tables were not ready in time" >&2
+        exit 1
+    networks:
+      - dbnet

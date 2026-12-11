@@ -1,0 +1,10 @@
+# Optional, on top of compose.prod.yaml: restart after crashes and reboots
+services:
+  frontend:
+    restart: unless-stopped
+  backend:
+    restart: unless-stopped
+  db:
+    restart: unless-stopped
+  nginx:
+    restart: unless-stopped

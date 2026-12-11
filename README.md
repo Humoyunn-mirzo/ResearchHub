@@ -104,6 +104,33 @@ Instead of building on the server, pull images from GitHub Container Registry:
 
 > Images are built by GitHub Actions on push to `main`. Ensure at least one push has completed before pulling.
 
+### Optional server setups
+`compose.prod.yaml` runs the site on its own. These files add to it and are **off by default**:
+
+| File | What it adds |
+|---|---|
+| `compose.live.yaml` | Restarts everything after a crash or reboot |
+| `compose.demo.yaml` | Sample universities, professors, students and projects. Nobody can log in to the sample accounts |
+| `compose.private.yaml` | Takes the site off the internet: plain HTTP, reachable only through an SSH tunnel |
+
+To use any of them, list the files you want in the server's `.env`, separated by `:`, with `compose.prod.yaml` first. For example, a public demo:
+```
+COMPOSE_FILE=compose.prod.yaml:compose.live.yaml:compose.demo.yaml
+```
+Then run `docker compose up -d`, **without** `-f`, which would ignore that line.
+
+To open a private site, run this on your computer, then visit http://localhost:8080:
+```
+ssh -N -L 8080:localhost:80 root@YOUR_SERVER_IP
+```
+
+To remove the sample data, take `compose.demo.yaml` out of `.env` first, then run:
+```
+docker rm -f demo-seed
+docker compose exec -T db sh -c 'psql -v ON_ERROR_STOP=1 -U "$APP_DB_USER" -d appdb' < demo/remove.sql
+```
+This also deletes real applications to sample projects and real messages with sample accounts.
+
 ### HTTPS certificate
 nginx won't start without a certificate. On a new server, point the domain at it, open port 80, and run this **before** starting the app:
 ```
