@@ -20,9 +20,9 @@ services:
     environment:
       # Overrides datasource in application.yaml
       SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/appdb
-    ## For access outside of docker container
+    ## Reachable from this machine only
     ports:
-      - "8080:8080"
+      - "127.0.0.1:8080:8080"
     depends_on:
       db:
         condition: service_healthy
@@ -43,9 +43,9 @@ services:
       interval: 3s
       timeout: 5s
       retries: 10
-    # For access outside of docker container
+    # Reachable from this machine only
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     networks:
       - appnet
 

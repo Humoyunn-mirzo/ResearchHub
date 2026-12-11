@@ -71,7 +71,7 @@ else
   exit 1
 fi
 
-$DOCKER_CMD exec -i db psql -U admin -d appdb -v ON_ERROR_STOP=1 <<EOF
+$DOCKER_CMD exec -i db sh -c 'psql -U "${APP_DB_USER:-$POSTGRES_USER}" -d appdb -v ON_ERROR_STOP=1' <<EOF
 INSERT INTO users (id, email, password_hash, name)
 VALUES (gen_random_uuid(), '$EMAIL_ESC', '$HASH_ESC', '$NAME_ESC')
 ON CONFLICT ON CONSTRAINT uq_users_email DO UPDATE SET

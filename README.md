@@ -60,15 +60,11 @@ You can build and run the entire platform using Docker Compose.
 
 The `.env` file's contents must be like so:
 ```
-DB_USER=admin
-DB_PASSWORD=password
-JWT_SECRET=SecretJwtKeyThatIsAtLeast32BytesLongInBase64
+DB_USER=researchhub
+DB_PASSWORD=<openssl rand -hex 32>
+JWT_SECRET=<openssl rand -base64 32>
 ```
-When running locally the user and password don't matter, but in production, a secret password will be used, which must not be leaked.
-When deploying to production, the JWT secret must be generated using the following command:
-```
-openssl rand -base64 32
-```
+Replace each `<...>` with the output of that command. Never reuse example or local values in production.
 
 
 ### Build, Run and Stop the project
@@ -90,6 +86,7 @@ Instead of building on the server, pull images from GitHub Container Registry:
 1. Add to `.env`:
    ```
    GITHUB_OWNER=your-github-username
+   DB_ADMIN_PASSWORD=<openssl rand -hex 32>
    ```
 
 2. Create a [GitHub Personal Access Token](https://github.com/settings/tokens) with `read:packages` scope.
@@ -107,7 +104,18 @@ Instead of building on the server, pull images from GitHub Container Registry:
 
 > Images are built by GitHub Actions on push to `main`. Ensure at least one push has completed before pulling.
 
+### Restoring data on a new server
+`db-init/` creates the non-superuser `DB_USER` only when the database volume is empty. Restore a reviewed, plain SQL dump (`pg_dump --no-owner --no-acl`) **before** starting the app:
+```
+docker compose -f compose.prod.yaml up -d --wait db
+docker exec -i db sh -c 'psql -v ON_ERROR_STOP=1 --single-transaction -U "$APP_DB_USER" -d appdb' < dump.sql
+docker compose -f compose.prod.yaml up -d
+```
+
 ### First-time setup (production)
+> [!WARNING]
+> Until the first admin exists, anyone who can reach the site can claim that account. Keep ports 80 and 443 closed to everyone but you until this is done.
+
 On a fresh deployment with no users, go to `/login` and click **Create first admin**. Enter email and password (min 8 characters) to create the initial admin account. This option is only available when no developers exist and is disabled after the first admin is created.
 
 ### Add admin via script (no hash needed)
