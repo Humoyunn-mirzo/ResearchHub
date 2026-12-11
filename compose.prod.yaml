@@ -14,38 +14,44 @@ services:
   backend:
     image: ghcr.io/${GITHUB_OWNER}/researchhub-backend:latest
     container_name: backend
-    env_file: .env
+    # Listed one by one so the database superuser password never reaches the app
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/appdb
+      DB_USER: ${DB_USER:?set DB_USER in .env}
+      DB_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in .env}
       GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID}
       GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET}
       FRONTEND_URL: ${FRONTEND_URL:-https://usp.uz}
-    ports:
-      - "8080:8080"
+    # No published port: only nginx talks to the backend
     depends_on:
       db:
         condition: service_healthy
     networks:
       - appnet
+      - dbnet
 
   db:
     image: postgres:16
     container_name: db
     environment:
       POSTGRES_DB: appdb
-      POSTGRES_USER: ${DB_USER}
-      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      # Superuser, for maintenance only. The app uses DB_USER (see db-init/)
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${DB_ADMIN_PASSWORD:?set DB_ADMIN_PASSWORD in .env}
+      APP_DB_USER: ${DB_USER:?set DB_USER in .env}
+      APP_DB_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
     volumes:
       - postgres_data:/var/lib/postgresql/data
+      - ./db-init:/docker-entrypoint-initdb.d:ro
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d appdb"]
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d appdb"]
       interval: 3s
       timeout: 5s
       retries: 10
-    ports:
-      - "5432:5432"
+    # Never publish 5432: Docker's published ports bypass ufw
     networks:
-      - appnet
+      - dbnet
 
   nginx:
     image: nginx:alpine
@@ -69,3 +75,6 @@ volumes:
 
 networks:
   appnet:
+  # No route to or from the internet
+  dbnet:
+    internal: true
