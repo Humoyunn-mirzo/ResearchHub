@@ -6,6 +6,7 @@ import java.util.UUID;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.domain.Specification;
+import org.springframework.security.access.AccessDeniedException;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.context.SecurityContextHolder;
@@ -66,6 +67,7 @@ public class UserService {
     public UserResponse updateUser(UUID id, UpdateUserRequest request) {
         User user = userRepository.findById(id)
             .orElseThrow(() -> new com.researchhub.backend.user.exception.UserNotFoundException(id));
+        assertCanManage(user);
         if (request.getName() != null && !request.getName().isBlank()) {
             user.setName(request.getName());
         }
@@ -88,16 +90,17 @@ public class UserService {
 
     @Transactional
     public void deleteUser(UUID id) {
-        if (!userRepository.existsById(id)) {
-            throw new com.researchhub.backend.user.exception.UserNotFoundException(id);
-        }
-        userRepository.deleteById(id);
+        User user = userRepository.findById(id)
+            .orElseThrow(() -> new com.researchhub.backend.user.exception.UserNotFoundException(id));
+        assertCanManage(user);
+        userRepository.delete(user);
     }
 
     @Transactional
     public void resetPassword(UUID id, String newPassword) {
         User user = userRepository.findById(id)
             .orElseThrow(() -> new com.researchhub.backend.user.exception.UserNotFoundException(id));
+        assertCanManage(user);
         user.setPasswordHash(passwordEncoder.encode(newPassword));
         userRepository.save(user);
     }
@@ -195,6 +198,13 @@ public class UserService {
         student.setName(displayName);
         student.setRoles(Set.of(UserRole.STUDENT));
         return studentRepository.save(student);
+    }
+
+    /** Only developers may change developer accounts; university admins may not. */
+    private void assertCanManage(User user) {
+        if (user.getRoles().contains(UserRole.DEVELOPER) && !isCurrentUserDeveloper()) {
+            throw new AccessDeniedException("Only developers can manage developer accounts");
+        }
     }
 
     private boolean isCurrentUserDeveloper() {

@@ -1,3 +1,7 @@
+server:
+  # Trust X-Forwarded-* from nginx, so login cookies are marked Secure over HTTPS
+  forward-headers-strategy: native
+
 spring:
   application:
     name: backend
