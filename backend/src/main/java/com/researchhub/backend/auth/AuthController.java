@@ -111,7 +111,8 @@ public class AuthController {
 
     @PostMapping("/register")
     public ResponseEntity<LoginResponse> register(@RequestBody AuthRegisterRequest req, HttpServletRequest httpReq) {
-        if ("PROFESSOR".equals(req.getRole())) {
+        // Public signup is for students only. Never trust a role sent by the client.
+        if (!"STUDENT".equals(req.getRole())) {
             return ResponseEntity.badRequest().build();
         }
         var name = req.getName() != null && !req.getName().isBlank() ? req.getName() : req.getEmail();

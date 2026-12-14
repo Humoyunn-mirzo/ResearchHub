@@ -1,0 +1,7 @@
+# Optional, on top of compose.prod.yaml: plain HTTP, reachable only through an SSH tunnel
+services:
+  nginx:
+    ports: !override
+      - "127.0.0.1:80:80"
+    volumes: !override
+      - ./nginx/nginx-http-only.conf:/etc/nginx/nginx.conf:ro
