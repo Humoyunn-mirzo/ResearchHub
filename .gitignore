@@ -48,3 +48,8 @@ bin/
 
 # Env file, contains sensitive information
 .env
+
+# Python bytecode
+__pycache__/
+*.pyc
+.DS_Store

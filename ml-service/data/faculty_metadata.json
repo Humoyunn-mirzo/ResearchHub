@@ -1,0 +1,2767 @@
+[
+  {
+    "professor_id": "A5065245210",
+    "name": "Mubashar Iqbal",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 16,
+    "topics": [
+      "Adversarial Robustness in Machine Learning",
+      "Blockchain Technology Applications and Security",
+      "Digital Transformation in Industry",
+      "Information and Cyber Security",
+      "Network Security and Intrusion Detection"
+    ],
+    "recent_papers": [
+      {
+        "title": "ENIGMA: An explainable digital twin security solution for cyber–physical systems",
+        "year": 2023,
+        "url": "https://openalex.org/W4380982224"
+      },
+      {
+        "title": "A framework for enhancing cyber incident response with Security-Enhancing Digital Twins in Cyber–Physical Systems",
+        "year": 2025,
+        "url": "https://openalex.org/W4407943148"
+      },
+      {
+        "title": "TRIPLE: A blockchain-based digital twin framework for cyber–physical systems security",
+        "year": 2024,
+        "url": "https://openalex.org/W4403670081"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5087318731",
+    "name": "Meelis Kull",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 25,
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Adversarial Robustness in Machine Learning",
+      "Imbalanced Data Classification Techniques",
+      "Machine Learning and Data Classification"
+    ],
+    "recent_papers": [
+      {
+        "title": "Classifier calibration: a survey on how to assess and improve predicted class probabilities",
+        "year": 2023,
+        "url": "https://openalex.org/W4376891107"
+      },
+      {
+        "title": "Cost-sensitive classification with cost uncertainty: do we need surrogate losses?",
+        "year": 2025,
+        "url": "https://openalex.org/W4409181419"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5113712910",
+    "name": "Mark Fishel",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 26,
+    "topics": [
+      "Domain Adaptation and Few-Shot Learning",
+      "Logic, Reasoning, and Knowledge",
+      "Multimodal Machine Learning Applications",
+      "Natural Language Processing Techniques",
+      "Speech Recognition and Synthesis",
+      "Speech and dialogue systems",
+      "Topic Modeling",
+      "Translation Studies and Practices"
+    ],
+    "recent_papers": [
+      {
+        "title": "Findings of the 2022 Conference on Machine Translation (WMT22)",
+        "year": 2022,
+        "url": "https://openalex.org/W7126464889"
+      },
+      {
+        "title": "Findings of the WMT24 General Machine Translation Shared Task: The LLM Era Is Here but MT Is Not Solved Yet",
+        "year": 2024,
+        "url": "https://openalex.org/W4404689873"
+      },
+      {
+        "title": "Findings of the 2023 Conference on Machine Translation (WMT23): LLMs Are Here but Not Quite There Yet",
+        "year": 2023,
+        "url": "https://openalex.org/W4389519188"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5066884035",
+    "name": "Raimundas Matulevičius",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 32,
+    "topics": [
+      "Applied Advanced Technologies",
+      "Blockchain Technology Applications and Security",
+      "Blockchain Technology in Education and Learning",
+      "Digital Transformation in Industry",
+      "Digital and Cyber Forensics",
+      "Information and Cyber Security",
+      "Security and Verification in Computing"
+    ],
+    "recent_papers": [
+      {
+        "title": "Blockchain-Based Digital Twins: Research Trends, Issues, and Future Challenges",
+        "year": 2022,
+        "url": "https://openalex.org/W3138191843"
+      },
+      {
+        "title": "Towards situational aware cyber-physical systems: A security-enhancing use case of blockchain-based digital twins",
+        "year": 2022,
+        "url": "https://openalex.org/W4280493844"
+      },
+      {
+        "title": "Addressing insider attacks via forensic-ready risk management",
+        "year": 2023,
+        "url": "https://openalex.org/W4318337934"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5005605270",
+    "name": "Gholamreza Anbarjafari",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 45,
+    "topics": [
+      "3D Shape Modeling and Analysis",
+      "Advanced Neural Network Applications",
+      "Advanced Vision and Imaging",
+      "Augmented Reality Applications",
+      "Disability Education and Employment",
+      "Domain Adaptation and Few-Shot Learning",
+      "Multimedia Learning Systems",
+      "Smart Agriculture and AI",
+      "Virtual Reality Applications and Impacts",
+      "Wildlife Ecology and Conservation"
+    ],
+    "recent_papers": [
+      {
+        "title": "Augmented Reality: Current and New Trends in Education",
+        "year": 2023,
+        "url": "https://openalex.org/W4386032737"
+      },
+      {
+        "title": "A Survey on Deep Learning Based Segmentation, Detection and Classification for 3D Point Clouds",
+        "year": 2023,
+        "url": "https://openalex.org/W4363675912"
+      },
+      {
+        "title": "Ungulate Detection and Species Classification from Camera Trap Images Using RetinaNet and Faster R-CNN",
+        "year": 2022,
+        "url": "https://openalex.org/W4214535878"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5081498005",
+    "name": "Lisa Yankovskaya",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 9,
+    "topics": [
+      "Natural Language Processing Techniques",
+      "Speech Recognition and Synthesis",
+      "Topic Modeling",
+      "Translation Studies and Practices"
+    ],
+    "recent_papers": [
+      {
+        "title": "Findings of the WMT25 General Machine Translation Shared Task: Time to Stop Evaluating on Easy Test Sets",
+        "year": 2025,
+        "url": "https://openalex.org/W4416033604"
+      },
+      {
+        "title": "Preliminary Ranking of WMT25 General Machine Translation Systems",
+        "year": 2025,
+        "url": "https://openalex.org/W4416050148"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5101524454",
+    "name": "Naveed Muhammad",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 30,
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Autonomous Vehicle Technology and Safety",
+      "Domain Adaptation and Few-Shot Learning",
+      "Indoor and Outdoor Localization Technologies",
+      "Robotics and Sensor-Based Localization"
+    ],
+    "recent_papers": [
+      {
+        "title": "Object Detection in Adverse Weather for Autonomous Driving through Data Merging and YOLOv8",
+        "year": 2023,
+        "url": "https://openalex.org/W4387638628"
+      },
+      {
+        "title": "A Survey on Localization for Autonomous Vehicles",
+        "year": 2023,
+        "url": "https://openalex.org/W4387789869"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5039513308",
+    "name": "Sedat Akleylek",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 25,
+    "topics": [
+      "Advanced Authentication Protocols Security",
+      "Adversarial Robustness in Machine Learning",
+      "Anomaly Detection Techniques and Applications",
+      "Artificial Immune Systems Applications",
+      "Blockchain Technology Applications and Security",
+      "Blockchain Technology in Education and Learning",
+      "Cryptography and Data Security",
+      "Energy Efficient Wireless Sensor Networks",
+      "IoT Networks and Protocols",
+      "IoT and Edge/Fog Computing",
+      "Network Packet Processing and Optimization",
+      "Network Security and Intrusion Detection",
+      "Security in Wireless Sensor Networks"
+    ],
+    "recent_papers": [
+      {
+        "title": "A Systematic Literature Review on Host-Based Intrusion Detection Systems",
+        "year": 2024,
+        "url": "https://openalex.org/W4391944556"
+      },
+      {
+        "title": "PP-PQB: Privacy-Preserving in Post-Quantum Blockchain-Based Systems: A Systematization of Knowledge",
+        "year": 2025,
+        "url": "https://openalex.org/W4407949641"
+      },
+      {
+        "title": "Group Key Management in Internet of Things: A Systematic Literature Review",
+        "year": 2023,
+        "url": "https://openalex.org/W4385191303"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5011512226",
+    "name": "Rajesh R. Sharma",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 27,
+    "topics": [
+      "Digitalization, Law, and Regulation",
+      "Emotion and Mood Recognition",
+      "Ethics and Social Impacts of AI",
+      "Hate Speech and Cyberbullying Detection",
+      "Law, AI, and Intellectual Property",
+      "Mental Health via Writing",
+      "Misinformation and Its Impacts",
+      "Music and Audio Processing",
+      "Sentiment Analysis and Opinion Mining",
+      "Spam and Phishing Detection",
+      "Speech Recognition and Synthesis",
+      "Speech and Audio Processing"
+    ],
+    "recent_papers": [
+      {
+        "title": "Towards a Privacy and Security-Aware Framework for Ethical AI: Guiding the Development and Assessment of AI Systems",
+        "year": 2024,
+        "url": "https://openalex.org/W4392828253"
+      },
+      {
+        "title": "A Transformer Based Approach for Abuse Detection in Code Mixed Indic Languages.",
+        "year": 2022,
+        "url": "https://openalex.org/W4309764780"
+      },
+      {
+        "title": "A Survey on Online Aggression: Content Detection and Behavioral Analysis on Social Media",
+        "year": 2025,
+        "url": "https://openalex.org/W4406053368"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5065801245",
+    "name": "Feras M. Awaysheh",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 20,
+    "topics": [
+      "Advanced Software Engineering Methodologies",
+      "Blockchain Technology Applications and Security",
+      "Cloud Data Security Solutions",
+      "Cryptography and Data Security",
+      "Cybersecurity and Information Systems",
+      "Domain Adaptation and Few-Shot Learning",
+      "Internet of Things and AI",
+      "IoT and Edge/Fog Computing",
+      "Network Security and Intrusion Detection",
+      "Privacy-Preserving Technologies in Data",
+      "Software Engineering Research",
+      "Software Engineering Techniques and Practices",
+      "Software-Defined Networks and 5G",
+      "Stochastic Gradient Optimization Techniques"
+    ],
+    "recent_papers": [
+      {
+        "title": "A Comprehensive Study on the Role of Machine Learning in 5G Security: Challenges, Technologies, and Solutions",
+        "year": 2023,
+        "url": "https://openalex.org/W4388634666"
+      },
+      {
+        "title": "MPCFL: Towards Multi-party Computation for Secure Federated Learning Aggregation",
+        "year": 2023,
+        "url": "https://openalex.org/W4393956384"
+      },
+      {
+        "title": "ASSERT: A Blockchain-Based Architectural Approach for Engineering Secure Self-Adaptive IoT Systems",
+        "year": 2022,
+        "url": "https://openalex.org/W4296793905"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5083872954",
+    "name": "Radwa El Shawi",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 14,
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Evolutionary Algorithms and Applications",
+      "Explainable Artificial Intelligence (XAI)",
+      "Machine Learning and Data Classification",
+      "Software Testing and Debugging Techniques"
+    ],
+    "recent_papers": [
+      {
+        "title": "A comparative evaluation of explainability techniques for image data",
+        "year": 2025,
+        "url": "https://openalex.org/W4416667350"
+      },
+      {
+        "title": "Empowering Machine Learning With Scalable Feature Engineering and Interpretable AutoML",
+        "year": 2024,
+        "url": "https://openalex.org/W4396941358"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5087032778",
+    "name": "Vijayakumar Anand",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 28,
+    "topics": [
+      "Advanced Image Processing Techniques",
+      "Image Processing Techniques and Applications",
+      "Image and Signal Denoising Methods"
+    ],
+    "recent_papers": [
+      {
+        "title": "Incoherent nonlinear deconvolution using an iterative algorithm for recovering limited-support images from blurred digital photographs",
+        "year": 2023,
+        "url": "https://openalex.org/W4388976658"
+      },
+      {
+        "title": "Improved Classification of Blurred Images with Deep-Learning Networks Using Lucy-Richardson-Rosen Algorithm",
+        "year": 2023,
+        "url": "https://openalex.org/W4362583047"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5080043050",
+    "name": "Huber Flores",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 23,
+    "topics": [
+      "Blockchain Technology Applications and Security",
+      "Context-Aware Activity Recognition Systems",
+      "Human Mobility and Location-Based Analysis",
+      "Internet of Things and AI",
+      "IoT and Edge/Fog Computing",
+      "Privacy, Security, and Data Protection",
+      "Privacy-Preserving Technologies in Data",
+      "Smart Agriculture and AI",
+      "Topic Modeling"
+    ],
+    "recent_papers": [
+      {
+        "title": "LLMs and IoT: A Comprehensive Survey on Large Language Models and the Internet of Things",
+        "year": 2026,
+        "url": "https://openalex.org/W7148479561"
+      },
+      {
+        "title": "ContextLLM: Meaningful Context Reasoning from Multi-Sensor and Multi-Device Data Using LLMs",
+        "year": 2025,
+        "url": "https://openalex.org/W4407389852"
+      },
+      {
+        "title": "Social-Aware Federated Learning: Challenges and Opportunities in Collaborative Data Training",
+        "year": 2022,
+        "url": "https://openalex.org/W4313182303"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5086523033",
+    "name": "Anastasija Nikiforova",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 28,
+    "topics": [
+      "Big Data and Business Intelligence",
+      "Data Analysis and Archiving",
+      "Data Quality and Management",
+      "E-Government and Public Services",
+      "Ethics and Social Impacts of AI",
+      "Library Science and Information Systems",
+      "Research Data Management Practices",
+      "Scientific Computing and Data Management",
+      "Smart Cities and Technologies"
+    ],
+    "recent_papers": [
+      {
+        "title": "Responsible AI Adoption in the Public Sector: A Data-Centric Taxonomy of AI Adoption Challenges",
+        "year": 2026,
+        "url": "https://openalex.org/W7154295978"
+      },
+      {
+        "title": "Community-driven governance of FAIRness assessment: an open issue, an open discussion",
+        "year": 2022,
+        "url": "https://openalex.org/W4312178829"
+      },
+      {
+        "title": "A Record Linkage-Based Data Deduplication Framework with DataCleaner Extension",
+        "year": 2022,
+        "url": "https://openalex.org/W4223610968"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5034095003",
+    "name": "Vesal Vojdani",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 16,
+    "topics": [
+      "Formal Methods in Verification",
+      "Logic, programming, and type systems",
+      "Software Testing and Debugging Techniques"
+    ],
+    "recent_papers": [
+      {
+        "title": "Clustered Relational Thread-Modular Abstract Interpretation with Local Traces",
+        "year": 2023,
+        "url": "https://openalex.org/W4366077049"
+      },
+      {
+        "title": "Goblint: Abstract Interpretation for Memory Safety and Termination",
+        "year": 2024,
+        "url": "https://openalex.org/W4393942824"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5085212075",
+    "name": "Marlon Dumas",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 90,
+    "topics": [
+      "Anomaly Detection Techniques and Applications",
+      "Business Process Modeling and Analysis",
+      "Crime, Illicit Activities, and Governance",
+      "Explainable Artificial Intelligence (XAI)",
+      "Imbalanced Data Classification Techniques",
+      "Recommender Systems and Techniques"
+    ],
+    "recent_papers": [
+      {
+        "title": "Time-aware and interpretable predictive monitoring system for Anti-Money Laundering",
+        "year": 2022,
+        "url": "https://openalex.org/W4224216692"
+      },
+      {
+        "title": "Explanatory Capabilities of Large Language Models in Prescriptive Process Monitoring",
+        "year": 2024,
+        "url": "https://openalex.org/W4402101069"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5003249945",
+    "name": "Cagri Ozcinar",
+    "university": "University of Tartu",
+    "country": "EE",
+    "h_index": 27,
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Ethics and Social Impacts of AI",
+      "Generative Adversarial Networks and Image Synthesis",
+      "Media, Gender, and Advertising",
+      "Recommender Systems and Techniques",
+      "Topic Modeling"
+    ],
+    "recent_papers": [
+      {
+        "title": "Quantifying Gender Bias in Large Language Models Using Information-Theoretic and Statistical Analysis",
+        "year": 2025,
+        "url": "https://openalex.org/W4409948913"
+      },
+      {
+        "title": "Generative AI-based style recommendation using fashion item detection and classification",
+        "year": 2024,
+        "url": "https://openalex.org/W4402505334"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5073042391",
+    "name": "Norbert Tihanyi",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 20,
+    "topics": [
+      "Adversarial Robustness in Machine Learning",
+      "Authorship Attribution and Profiling",
+      "Formal Methods in Verification",
+      "Logic, programming, and type systems",
+      "Multimodal Machine Learning Applications",
+      "Natural Language Processing Techniques",
+      "Security and Verification in Computing",
+      "Software Engineering Research",
+      "Software Testing and Debugging Techniques",
+      "Topic Modeling",
+      "Web Application Security Vulnerabilities"
+    ],
+    "recent_papers": [
+      {
+        "title": "From prompt injections to protocol exploits: Threats in LLM-powered AI agents workflows",
+        "year": 2025,
+        "url": "https://openalex.org/W4416525422"
+      },
+      {
+        "title": "Reasoning beyond limits: Advances and open problems for LLMs",
+        "year": 2025,
+        "url": "https://openalex.org/W4414416643"
+      },
+      {
+        "title": "ESBMC v7.4: Harnessing the Power of Intervals",
+        "year": 2024,
+        "url": "https://openalex.org/W4393942893"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5078675866",
+    "name": "Zoltán Illés",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 21,
+    "topics": [
+      "Advanced Clustering Algorithms Research",
+      "Advanced Steganography and Watermarking Techniques",
+      "Artificial Intelligence in Healthcare",
+      "Biometric Identification and Security",
+      "Blockchain Technology Applications and Security",
+      "Blockchain Technology in Education and Learning",
+      "Chaos-based Image/Signal Encryption",
+      "Computer Science and Engineering",
+      "Education during COVID-19 pandemic",
+      "Explainable Artificial Intelligence (XAI)",
+      "Face and Expression Recognition",
+      "Face recognition and analysis",
+      "Food Supply Chain Traceability",
+      "Internet Traffic Analysis and Secure E-voting",
+      "Internet of Things and AI",
+      "Mobile Ad Hoc Networks",
+      "Network Security and Intrusion Detection",
+      "Online Learning and Analytics",
+      "Online and Blended Learning",
+      "Privacy-Preserving Technologies in Data",
+      "Stability and Control of Uncertain Systems",
+      "Wireless Networks and Protocols"
+    ],
+    "recent_papers": [
+      {
+        "title": "Face Spoofing, Age, Gender and Facial Expression Recognition Using Advance Neural Network Architecture-Based Biometric System",
+        "year": 2022,
+        "url": "https://openalex.org/W4285005369"
+      },
+      {
+        "title": "Networked control system with MANET communication and AODV routing",
+        "year": 2022,
+        "url": "https://openalex.org/W4309778239"
+      },
+      {
+        "title": "An enhanced self-learning-based clustering scheme for real-time traffic data distribution in wireless networks",
+        "year": 2023,
+        "url": "https://openalex.org/W4382468148"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5049551315",
+    "name": "Balázs Aczél",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 43,
+    "topics": [
+      "Academic Publishing and Open Access",
+      "Academic integrity and plagiarism",
+      "Artificial Intelligence Applications",
+      "Artificial Intelligence in Healthcare and Education",
+      "Ethics and Social Impacts of AI",
+      "Meta-analysis and systematic reviews",
+      "Research Data Management Practices"
+    ],
+    "recent_papers": [
+      {
+        "title": "How should the advancement of large language models affect the practice of science?",
+        "year": 2025,
+        "url": "https://openalex.org/W4406855515"
+      },
+      {
+        "title": "Raising the value of research studies in psychological science by increasing the credibility of research reports: the transparent Psi project",
+        "year": 2023,
+        "url": "https://openalex.org/W4319657189"
+      },
+      {
+        "title": "Core principles of responsible generative AI usage in research",
+        "year": 2025,
+        "url": "https://openalex.org/W4415149087"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5059612866",
+    "name": "Chaman Verma",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 31,
+    "topics": [
+      "Access Control and Trust",
+      "Advanced Image and Video Retrieval Techniques",
+      "Blockchain Technology Applications and Security",
+      "Blockchain Technology in Education and Learning",
+      "Context-Aware Activity Recognition Systems",
+      "Cryptography and Data Security",
+      "Digital Media Forensic Detection",
+      "Distributed systems and fault tolerance",
+      "Energy Efficient Wireless Sensor Networks",
+      "Hand Gesture Recognition Systems",
+      "Hearing Impairment and Communication",
+      "Human Pose and Action Recognition",
+      "Image Retrieval and Classification Techniques",
+      "Mobile Ad Hoc Networks",
+      "Natural Language Processing Techniques",
+      "Security in Wireless Sensor Networks",
+      "User Authentication and Security Systems",
+      "Web Application Security Vulnerabilities",
+      "Wireless Communication Security Techniques",
+      "Wireless Sensor Networks for Data Analysis"
+    ],
+    "recent_papers": [
+      {
+        "title": "Secure Routing-Based Energy Optimization for IoT Application with Heterogeneous Wireless Sensor Networks",
+        "year": 2022,
+        "url": "https://openalex.org/W4283762958"
+      },
+      {
+        "title": "Energy-Efficient Network Protocols and Resilient Data Transmission Schemes for Wireless Sensor Networks—An Experimental Survey",
+        "year": 2022,
+        "url": "https://openalex.org/W4310036703"
+      },
+      {
+        "title": "Improved Secure Encryption with Energy Optimization Using Random Permutation Pseudo Algorithm Based on Internet of Thing in Wireless Sensor Networks",
+        "year": 2022,
+        "url": "https://openalex.org/W4312038107"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5102924506",
+    "name": "András Lukács",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 9,
+    "topics": [
+      "Adversarial Robustness in Machine Learning",
+      "Natural Language Processing Techniques",
+      "Network Security and Intrusion Detection",
+      "Sentiment Analysis and Opinion Mining",
+      "Topic Modeling",
+      "Web Application Security Vulnerabilities"
+    ],
+    "recent_papers": [
+      {
+        "title": "HackSynth: LLM Agent and Evaluation Framework for Autonomous Penetration Testing",
+        "year": 2024,
+        "url": "https://openalex.org/W4405035082"
+      },
+      {
+        "title": "LlamBERT: Large-scale low-cost data annotation in NLP",
+        "year": 2024,
+        "url": "https://openalex.org/W4393212800"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5098622915",
+    "name": "Alwahab Dhulfiqar Zoltán",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 6,
+    "topics": [
+      "Blockchain Technology Applications and Security",
+      "Cloud Computing and Resource Management",
+      "Internet of Things and AI",
+      "IoT and Edge/Fog Computing",
+      "Software Engineering Techniques and Practices",
+      "Software System Performance and Reliability"
+    ],
+    "recent_papers": [
+      {
+        "title": "Trends, prospects, challenges, and security in the healthcare internet of things",
+        "year": 2024,
+        "url": "https://openalex.org/W4405415571"
+      },
+      {
+        "title": "Beyond Containers: Orchestrating Microservices with Minikube, Kubernetes, Docker, and Compose for Seamless Deployment and Scalability",
+        "year": 2024,
+        "url": "https://openalex.org/W4396908519"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5006085913",
+    "name": "Attila Kiss",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 17,
+    "topics": [
+      "Artificial Intelligence in Healthcare",
+      "Blockchain Technology Applications and Security",
+      "Blockchain Technology in Education and Learning",
+      "Digital Transformation in Law",
+      "Educational Outcomes and Influences",
+      "Online Learning and Analytics"
+    ],
+    "recent_papers": [
+      {
+        "title": "Predicting and Comparing Students’ Online and Offline Academic Performance Using Machine Learning Algorithms",
+        "year": 2023,
+        "url": "https://openalex.org/W4361225589"
+      },
+      {
+        "title": "Toward Building Smart Contract-Based Higher Education Systems Using Zero-Knowledge Ethereum Virtual Machine",
+        "year": 2023,
+        "url": "https://openalex.org/W4318483053"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5055855657",
+    "name": "Máté Nagy",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 28,
+    "topics": [
+      "Advanced Vision and Imaging",
+      "Face recognition and analysis",
+      "Human Pose and Action Recognition",
+      "Video Surveillance and Tracking Methods"
+    ],
+    "recent_papers": [
+      {
+        "title": "3D-POP - An Automated Annotation Approach to Facilitate Markerless 2D-3D Tracking of Freely Moving Birds with Marker-Based Motion Capture",
+        "year": 2023,
+        "url": "https://openalex.org/W4386075542"
+      },
+      {
+        "title": "3D-MuPPET: 3D Multi-Pigeon Pose Estimation and Tracking",
+        "year": 2024,
+        "url": "https://openalex.org/W4396694043"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5059584176",
+    "name": "István Csabai",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 100,
+    "topics": [
+      "AI in cancer detection",
+      "Artificial Intelligence in Healthcare and Education",
+      "Colorectal Cancer Screening and Detection",
+      "Domain Adaptation and Few-Shot Learning",
+      "Medical Image Segmentation Techniques",
+      "Radiomics and Machine Learning in Medical Imaging"
+    ],
+    "recent_papers": [
+      {
+        "title": "Physical imaging parameter variation drives domain shift",
+        "year": 2022,
+        "url": "https://openalex.org/W4311671282"
+      },
+      {
+        "title": "HunCRC: annotated pathological slides to enhance deep learning applications in colorectal cancer screening",
+        "year": 2022,
+        "url": "https://openalex.org/W4283658271"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5044554457",
+    "name": "Imre Lendák",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 14,
+    "topics": [
+      "Anomaly Detection Techniques and Applications",
+      "Cybersecurity and Cyber Warfare Studies",
+      "Fault Detection and Control Systems",
+      "Information Systems Education and Curriculum Development",
+      "Information and Cyber Security",
+      "Network Security and Intrusion Detection"
+    ],
+    "recent_papers": [
+      {
+        "title": "Explainable correlation-based anomaly detection for Industrial Control Systems",
+        "year": 2025,
+        "url": "https://openalex.org/W4407113914"
+      },
+      {
+        "title": "Understanding Cybersecurity Education Gaps in Europe",
+        "year": 2024,
+        "url": "https://openalex.org/W4390577979"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5087944053",
+    "name": "Miklós Rásonyi",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 20,
+    "topics": [
+      "Gaussian Processes and Bayesian Inference",
+      "Markov Chains and Monte Carlo Methods",
+      "Neural Networks and Applications",
+      "Stochastic Gradient Optimization Techniques"
+    ],
+    "recent_papers": [
+      {
+        "title": "Taming Neural Networks with TUSLA: Nonconvex Learning via Adaptive Stochastic Gradient Langevin Algorithms",
+        "year": 2023,
+        "url": "https://openalex.org/W3037401783"
+      },
+      {
+        "title": "Stochastic Gradient Hamiltonian Monte Carlo for non-convex learning",
+        "year": 2022,
+        "url": "https://openalex.org/W3003439716"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5054654725",
+    "name": "Bálint Molnár",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 17,
+    "topics": [
+      "Blockchain Technology Applications and Security",
+      "Digital Transformation in Financial Services",
+      "FinTech, Crowdfunding, Digital Finance",
+      "Model-Driven Software Engineering Techniques",
+      "Semantic Web and Ontologies",
+      "Topic Modeling"
+    ],
+    "recent_papers": [
+      {
+        "title": "Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching",
+        "year": 2026,
+        "url": "https://openalex.org/W4406482986"
+      },
+      {
+        "title": "Digital assets: risks, regulations, mitigation",
+        "year": 2026,
+        "url": "https://openalex.org/W7128361419"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5009713228",
+    "name": "Tamás Kozsik",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 12,
+    "topics": [
+      "Security and Verification in Computing",
+      "Software Engineering Research",
+      "Software Engineering Techniques and Practices",
+      "Software System Performance and Reliability",
+      "Software Testing and Debugging Techniques",
+      "Web Application Security Vulnerabilities"
+    ],
+    "recent_papers": [
+      {
+        "title": "Comprehensive Evaluation of Static Analysis Tools for Their Performance in Finding Vulnerabilities in Java Code",
+        "year": 2024,
+        "url": "https://openalex.org/W4394862968"
+      },
+      {
+        "title": "Multi-Project Multi-Environment Approach—An Enhancement to Existing DevOps and Continuous Integration and Continuous Deployment Tools",
+        "year": 2023,
+        "url": "https://openalex.org/W4389347078"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5075364419",
+    "name": "Péter Ligeti",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 14,
+    "topics": [
+      "Advanced Multi-Objective Optimization Algorithms",
+      "Cloud Data Security Solutions",
+      "Cryptography and Data Security",
+      "Metaheuristic Optimization Algorithms Research",
+      "Privacy-Preserving Technologies in Data",
+      "Stochastic Gradient Optimization Techniques"
+    ],
+    "recent_papers": [
+      {
+        "title": "A Secure Federated Data-Driven Evolutionary Multi-Objective Optimization Algorithm",
+        "year": 2023,
+        "url": "https://openalex.org/W4387448016"
+      },
+      {
+        "title": "Secure Federated Evolutionary Optimization—A Survey",
+        "year": 2023,
+        "url": "https://openalex.org/W4389410285"
+      },
+      {
+        "title": "Fedlabx: a practical and privacy-preserving framework for federated learning",
+        "year": 2023,
+        "url": "https://openalex.org/W4385420067"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5060308984",
+    "name": "Sándor Laki",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 19,
+    "topics": [
+      "Embedded Systems Design Techniques",
+      "Network Packet Processing and Optimization",
+      "Network Traffic and Congestion Control",
+      "Software-Defined Networks and 5G"
+    ],
+    "recent_papers": [
+      {
+        "title": "Hybrid P4 Programmable Pipelines for 5G gNodeB and User Plane Functions",
+        "year": 2022,
+        "url": "https://openalex.org/W4293173913"
+      },
+      {
+        "title": "DeepQoS: Core-Stateless Hierarchical QoS in Programmable Switches",
+        "year": 2022,
+        "url": "https://openalex.org/W4213032268"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5022626150",
+    "name": "Patrick van der Smagt",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 47,
+    "topics": [
+      "Adaptive Dynamic Programming Control",
+      "Digitalization, Law, and Regulation",
+      "Ethics and Social Impacts of AI",
+      "Ethics in Business and Education",
+      "Model Reduction and Neural Networks",
+      "Reinforcement Learning in Robotics"
+    ],
+    "recent_papers": [
+      {
+        "title": "A sector-based approach to AI ethics: Understanding ethical issues of AI-related incidents within their sectoral context",
+        "year": 2023,
+        "url": "https://openalex.org/W4386242335"
+      },
+      {
+        "title": "FlowQ: Energy-Guided Flow Policies for Offline Reinforcement Learning",
+        "year": 2025,
+        "url": "https://openalex.org/W4417298700"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5060440309",
+    "name": "Tamás Jónás",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 15,
+    "topics": [
+      "Advanced Algebra and Logic",
+      "Fuzzy Logic and Control Systems",
+      "Fuzzy and Soft Set Theory"
+    ],
+    "recent_papers": [
+      {
+        "title": "The generalized sigmoid function and its connection with logical operators",
+        "year": 2022,
+        "url": "https://openalex.org/W4205590002"
+      },
+      {
+        "title": "Generalizing the sigmoid function using continuous-valued logic",
+        "year": 2022,
+        "url": "https://openalex.org/W4213261399"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5033084296",
+    "name": "Gergely Bencsik",
+    "university": "Eötvös Loránd University",
+    "country": "HU",
+    "h_index": 5,
+    "topics": [
+      "Advanced Image and Video Retrieval Techniques",
+      "Advanced Neural Network Applications",
+      "Data Mining and Machine Learning Applications",
+      "Image and Object Detection Techniques",
+      "Imbalanced Data Classification Techniques",
+      "Machine Learning and Data Classification"
+    ],
+    "recent_papers": [
+      {
+        "title": "A Survey of Six Classical Classifiers, Including Algorithms, Methodological Characteristics, Foundational Variants, and Recent Advances",
+        "year": 2026,
+        "url": "https://openalex.org/W7117971359"
+      },
+      {
+        "title": "Edges in image with illumination variations scenarios: a review",
+        "year": 2025,
+        "url": "https://openalex.org/W4414060406"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5073483894",
+    "name": "Jakob Nikolas Kather",
+    "university": "Technische Universität Dresden",
+    "country": "DE",
+    "h_index": 88,
+    "topics": [
+      "AI in cancer detection",
+      "Adversarial Robustness in Machine Learning",
+      "Artificial Intelligence in Healthcare and Education",
+      "Biomedical Text Mining and Ontologies",
+      "Breast Cancer Treatment Studies",
+      "Cancer Genomics and Diagnostics",
+      "Cell Image Analysis Techniques",
+      "Colorectal Cancer Screening and Detection",
+      "Cutaneous Melanoma Detection and Management",
+      "Digital Media Forensic Detection",
+      "Explainable Artificial Intelligence (XAI)",
+      "Gastric Cancer Management and Outcomes",
+      "Generative Adversarial Networks and Image Synthesis",
+      "Genetic factors in colorectal cancer",
+      "Hepatocellular Carcinoma Treatment and Prognosis",
+      "Machine Learning in Healthcare",
+      "Medical Image Segmentation Techniques",
+      "Misinformation and Its Impacts",
+      "Multimodal Machine Learning Applications",
+      "Privacy-Preserving Technologies in Data",
+      "Radiomics and Machine Learning in Medical Imaging"
+    ],
+    "recent_papers": [
+      {
+        "title": "Denoising diffusion probabilistic models for 3D medical image generation",
+        "year": 2023,
+        "url": "https://openalex.org/W4372336638"
+      },
+      {
+        "title": "Transformer-based biomarker prediction from colorectal cancer histology: A large-scale multicentric study",
+        "year": 2023,
+        "url": "https://openalex.org/W4386303561"
+      },
+      {
+        "title": "Privacy-preserving large language models for structured medical information retrieval",
+        "year": 2024,
+        "url": "https://openalex.org/W4402713323"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5023936439",
+    "name": "Frank H. P. Fitzek",
+    "university": "Technische Universität Dresden",
+    "country": "DE",
+    "h_index": 50,
+    "topics": [
+      "Cloud Computing and Resource Management",
+      "Cloud Data Security Solutions",
+      "Cryptography and Data Security",
+      "Internet Traffic Analysis and Secure E-voting",
+      "IoT and Edge/Fog Computing",
+      "Multimedia Communication and Technology",
+      "Network Time Synchronization Technologies",
+      "Network Traffic and Congestion Control",
+      "Software-Defined Networks and 5G"
+    ],
+    "recent_papers": [
+      {
+        "title": "Survey on Fully Homomorphic Encryption, Theory, and Applications",
+        "year": 2022,
+        "url": "https://openalex.org/W4302734258"
+      },
+      {
+        "title": "TSN-FlexTest: Flexible TSN Measurement Testbed",
+        "year": 2023,
+        "url": "https://openalex.org/W4387917733"
+      },
+      {
+        "title": "SAP: Subchain-Aware NFV Service Placement in Mobile Edge Cloud",
+        "year": 2022,
+        "url": "https://openalex.org/W4292968496"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5002235575",
+    "name": "Roberto Calandra",
+    "university": "Technische Universität Dresden",
+    "country": "DE",
+    "h_index": 49,
+    "topics": [
+      "Multimodal Machine Learning Applications",
+      "Multisensory perception and integration",
+      "Natural Language Processing Techniques",
+      "Reinforcement Learning in Robotics",
+      "Robot Manipulation and Learning",
+      "Teleoperation and Haptic Systems",
+      "Topic Modeling"
+    ],
+    "recent_papers": [
+      {
+        "title": "ManiSkill3: GPU Parallelized Robotics Simulation and Rendering for Generalizable Embodied AI",
+        "year": 2024,
+        "url": "https://openalex.org/W4403819516"
+      },
+      {
+        "title": "A Touch, Vision, and Language Dataset for Multimodal Alignment",
+        "year": 2024,
+        "url": "https://openalex.org/W4392019819"
+      },
+      {
+        "title": "The Alignment Ceiling: Objective Mismatch in Reinforcement Learning from Human Feedback",
+        "year": 2023,
+        "url": "https://openalex.org/W4388275013"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5021825303",
+    "name": "Amir Mosavi",
+    "university": "Technische Universität Dresden",
+    "country": "DE",
+    "h_index": 12,
+    "topics": [
+      "AI in cancer detection",
+      "Artificial Intelligence in Healthcare",
+      "Blockchain Technology Applications and Security",
+      "Digital Imaging for Blood Diseases",
+      "Internet of Things and AI",
+      "Lung Cancer Diagnosis and Treatment",
+      "Medical Image Segmentation Techniques",
+      "Oral Health Pathology and Treatment",
+      "Privacy-Preserving Technologies in Data",
+      "Radiomics and Machine Learning in Medical Imaging"
+    ],
+    "recent_papers": [
+      {
+        "title": "A secure healthcare 5.0 system based on blockchain technology entangled with federated learning technique",
+        "year": 2022,
+        "url": "https://openalex.org/W4296552403"
+      },
+      {
+        "title": "Histopathologic Oral Cancer Prediction Using Oral Squamous Cell Carcinoma Biopsy Empowered with Transfer Learning",
+        "year": 2022,
+        "url": "https://openalex.org/W4280605685"
+      },
+      {
+        "title": "Breast Cancer Detection and Classification Empowered With Transfer Learning",
+        "year": 2022,
+        "url": "https://openalex.org/W4283792547"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5089029609",
+    "name": "Jakob Zscheischler",
+    "university": "Technische Universität Dresden",
+    "country": "DE",
+    "h_index": 79,
+    "topics": [
+      "Climate change impacts on agriculture",
+      "Explainable Artificial Intelligence (XAI)",
+      "Machine Learning in Materials Science",
+      "Scientific Computing and Data Management",
+      "Smart Agriculture and AI"
+    ],
+    "recent_papers": [
+      {
+        "title": "How Interpretable Machine Learning Can Benefit Process Understanding in the Geosciences",
+        "year": 2024,
+        "url": "https://openalex.org/W4400660198"
+      },
+      {
+        "title": "Cross-Validation Strategy Impacts the Performance and Interpretation of Machine Learning Models",
+        "year": 2023,
+        "url": "https://openalex.org/W4383820970"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5043672607",
+    "name": "Raimund Dachselt",
+    "university": "Technische Universität Dresden",
+    "country": "DE",
+    "h_index": 49,
+    "topics": [
+      "Aesthetic Perception and Analysis",
+      "Augmented Reality Applications",
+      "Data Visualization and Analytics",
+      "Interactive and Immersive Displays",
+      "Usability and User Interface Design",
+      "Virtual Reality Applications and Impacts"
+    ],
+    "recent_papers": [
+      {
+        "title": "Where Should We Put It? Layout and Placement Strategies of Documents in Augmented Reality for Collaborative Sensemaking",
+        "year": 2022,
+        "url": "https://openalex.org/W4224992082"
+      },
+      {
+        "title": "BeauVis: A Validated Scale for Measuring the Aesthetic Pleasure of Visual Representations",
+        "year": 2022,
+        "url": "https://openalex.org/W4288804665"
+      },
+      {
+        "title": "Pearl: Physical Environment based Augmented Reality Lenses for In-Situ Human Movement Analysis",
+        "year": 2023,
+        "url": "https://openalex.org/W4366547494"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5047885029",
+    "name": "Rainer Lasch",
+    "university": "Technische Universität Dresden",
+    "country": "DE",
+    "h_index": 27,
+    "topics": [
+      "Blockchain Technology Applications and Security",
+      "Food Supply Chain Traceability",
+      "Pharmaceutical Quality and Counterfeiting",
+      "Supply Chain and Inventory Management",
+      "Sustainable Supply Chain Management"
+    ],
+    "recent_papers": [
+      {
+        "title": "Blockchain Technology in Operations & Supply Chain Management: A Content Analysis",
+        "year": 2022,
+        "url": "https://openalex.org/W4280623204"
+      },
+      {
+        "title": "Blockchain concept to combat drug counterfeiting by increasing supply chain visibility",
+        "year": 2022,
+        "url": "https://openalex.org/W4307855385"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5020450595",
+    "name": "Susanne Strahringer",
+    "university": "Technische Universität Dresden",
+    "country": "DE",
+    "h_index": 25,
+    "topics": [
+      "Software Engineering Techniques and Practices",
+      "Spreadsheets and End-User Computing",
+      "Technology Adoption and User Behaviour"
+    ],
+    "recent_papers": [
+      {
+        "title": "Practitioners’ Perceptions on the Adoption of Low Code Development Platforms",
+        "year": 2023,
+        "url": "https://openalex.org/W4327808470"
+      },
+      {
+        "title": "Drivers and Inhibitors of Low Code Development Platform Adoption",
+        "year": 2022,
+        "url": "https://openalex.org/W4312841245"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5083800253",
+    "name": "Stephen Gilbert",
+    "university": "Technische Universität Dresden",
+    "country": "DE",
+    "h_index": 39,
+    "topics": [
+      "Artificial Intelligence Applications",
+      "Artificial Intelligence in Healthcare and Education",
+      "Computational Drug Discovery Methods",
+      "Ethics and Social Impacts of AI",
+      "Explainable Artificial Intelligence (XAI)"
+    ],
+    "recent_papers": [
+      {
+        "title": "Artificial Intelligence awarded two Nobel Prizes for innovations that will shape the future of medicine",
+        "year": 2024,
+        "url": "https://openalex.org/W4404696354"
+      },
+      {
+        "title": "Could transparent model cards with layered accessible information drive trust and safety in health AI?",
+        "year": 2025,
+        "url": "https://openalex.org/W4407918369"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5030115692",
+    "name": "Jerónimo Castrillón",
+    "university": "Technische Universität Dresden",
+    "country": "DE",
+    "h_index": 28,
+    "topics": [
+      "Advanced Memory and Neural Computing",
+      "Distributed systems and fault tolerance",
+      "Embedded Systems Design Techniques",
+      "Logic, programming, and type systems",
+      "Parallel Computing and Optimization Techniques"
+    ],
+    "recent_papers": [
+      {
+        "title": "High-performance Deterministic Concurrency Using Lingua Franca",
+        "year": 2023,
+        "url": "https://openalex.org/W4386254894"
+      },
+      {
+        "title": "CINM (Cinnamon): A Compilation Infrastructure for Heterogeneous Compute In-Memory and Compute Near-Memory Paradigms",
+        "year": 2024,
+        "url": "https://openalex.org/W4409328995"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5062843383",
+    "name": "Jochen Hartmann",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 17,
+    "topics": [
+      "Artificial Intelligence Applications",
+      "Computational and Text Analysis Methods",
+      "Ethics and Social Impacts of AI",
+      "Generative Adversarial Networks and Image Synthesis",
+      "Sentiment Analysis and Opinion Mining",
+      "Topic Modeling"
+    ],
+    "recent_papers": [
+      {
+        "title": "Generative AI",
+        "year": 2023,
+        "url": "https://openalex.org/W4386693657"
+      },
+      {
+        "title": "Sentiment Analysis in the Age of Generative AI",
+        "year": 2024,
+        "url": "https://openalex.org/W4392462461"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5068384981",
+    "name": "Xiao Xiang Zhu",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 101,
+    "topics": [
+      "Advanced Image Fusion Techniques",
+      "Advanced Neural Network Applications",
+      "Adversarial Robustness in Machine Learning",
+      "Domain Adaptation and Few-Shot Learning",
+      "Gaussian Processes and Bayesian Inference",
+      "Image Enhancement Techniques",
+      "Image and Signal Denoising Methods",
+      "Multimodal Machine Learning Applications",
+      "Remote Sensing and Land Use",
+      "Remote-Sensing Image Classification",
+      "Satellite Image Processing and Photogrammetry"
+    ],
+    "recent_papers": [
+      {
+        "title": "A survey of uncertainty in deep neural networks",
+        "year": 2023,
+        "url": "https://openalex.org/W3183048323"
+      },
+      {
+        "title": "Neural Plasticity-Inspired Multimodal Foundation Model for Earth Observation",
+        "year": 2024,
+        "url": "https://openalex.org/W4393178589"
+      },
+      {
+        "title": "Vision-Language Models in Remote Sensing: Current progress and future trends",
+        "year": 2024,
+        "url": "https://openalex.org/W4394966885"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5026634347",
+    "name": "Angela Dai",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 55,
+    "topics": [
+      "3D Shape Modeling and Analysis",
+      "3D Surveying and Cultural Heritage",
+      "Advanced Neural Network Applications",
+      "Advanced Vision and Imaging"
+    ],
+    "recent_papers": [
+      {
+        "title": "ScanNet++: A High-Fidelity Dataset of 3D Indoor Scenes",
+        "year": 2023,
+        "url": "https://openalex.org/W4390873101"
+      },
+      {
+        "title": "Panoptic Lifting for 3D Scene Understanding with Neural Fields",
+        "year": 2023,
+        "url": "https://openalex.org/W4386075898"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5075639297",
+    "name": "Chunyang Chen",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 48,
+    "topics": [
+      "Advanced Malware Detection Techniques",
+      "Mobile and Web Applications",
+      "Software Engineering Research",
+      "Software Engineering Techniques and Practices",
+      "Software Testing and Debugging Techniques"
+    ],
+    "recent_papers": [
+      {
+        "title": "Software Testing With Large Language Models: Survey, Landscape, and Vision",
+        "year": 2024,
+        "url": "https://openalex.org/W4391974543"
+      },
+      {
+        "title": "Make LLM a Testing Expert: Bringing Human-like Interaction to Mobile GUI Testing via Functionality-aware Decisions",
+        "year": 2024,
+        "url": "https://openalex.org/W4394769323"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5063781430",
+    "name": "Alois Knoll",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 86,
+    "topics": [
+      "Adaptive Dynamic Programming Control",
+      "Advanced Image Processing Techniques",
+      "Image Enhancement Techniques",
+      "Image Processing Techniques and Applications",
+      "Image and Signal Denoising Methods",
+      "Machine Learning and Algorithms",
+      "Reinforcement Learning in Robotics"
+    ],
+    "recent_papers": [
+      {
+        "title": "A Review of Safe Reinforcement Learning: Methods, Theories, and Applications",
+        "year": 2024,
+        "url": "https://openalex.org/W4402402057"
+      },
+      {
+        "title": "Omni-Kernel Network for Image Restoration",
+        "year": 2024,
+        "url": "https://openalex.org/W4393150006"
+      },
+      {
+        "title": "Focal Network for Image Restoration",
+        "year": 2023,
+        "url": "https://openalex.org/W4390874447"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5041092666",
+    "name": "Federico Tombari",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 92,
+    "topics": [
+      "3D Shape Modeling and Analysis",
+      "Advanced Image and Video Retrieval Techniques",
+      "Advanced Neural Network Applications",
+      "Advanced Vision and Imaging",
+      "Autonomous Vehicle Technology and Safety",
+      "Computer Graphics and Visualization Techniques",
+      "Domain Adaptation and Few-Shot Learning",
+      "Generative Adversarial Networks and Image Synthesis",
+      "Robot Manipulation and Learning"
+    ],
+    "recent_papers": [
+      {
+        "title": "Neural Fields in Visual Computing and Beyond",
+        "year": 2022,
+        "url": "https://openalex.org/W4297846303"
+      },
+      {
+        "title": "SHIFT: A Synthetic Driving Dataset for Continuous Multi-Task Domain Adaptation",
+        "year": 2022,
+        "url": "https://openalex.org/W4283066310"
+      },
+      {
+        "title": "ZebraPose: Coarse to Fine Surface Encoding for 6DoF Object Pose Estimation",
+        "year": 2022,
+        "url": "https://openalex.org/W4221167997"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5002144203",
+    "name": "Christoph Lütge",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 31,
+    "topics": [
+      "AI and HR Technologies",
+      "COVID-19 Digital Contact Tracing",
+      "Digitalization, Law, and Regulation",
+      "Employer Branding and e-HRM",
+      "Ethics and Social Impacts of AI"
+    ],
+    "recent_papers": [
+      {
+        "title": "Ethics of AI-Enabled Recruiting and Selection: A Review and Research Agenda",
+        "year": 2022,
+        "url": "https://openalex.org/W4210867863"
+      },
+      {
+        "title": "AI-powered public surveillance systems: why we (might) need them and how we want them",
+        "year": 2022,
+        "url": "https://openalex.org/W4298326021"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5003606899",
+    "name": "Reinhard Heckel",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 42,
+    "topics": [
+      "Advanced Image Processing Techniques",
+      "Domain Adaptation and Few-Shot Learning",
+      "Image Enhancement Techniques",
+      "Image and Signal Denoising Methods",
+      "Multimodal Machine Learning Applications",
+      "Natural Language Processing Techniques",
+      "Topic Modeling"
+    ],
+    "recent_papers": [
+      {
+        "title": "DataComp-LM: In search of the next generation of training sets for language models",
+        "year": 2024,
+        "url": "https://openalex.org/W4415798713"
+      },
+      {
+        "title": "OpenThoughts: Data Recipes for Reasoning Models",
+        "year": 2026,
+        "url": "https://openalex.org/W4416131312"
+      },
+      {
+        "title": "Zero-Shot Noise2Noise: Efficient Image Denoising without any Data",
+        "year": 2023,
+        "url": "https://openalex.org/W4386076517"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5088583491",
+    "name": "Matthias Nießner",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 100,
+    "topics": [
+      "3D Shape Modeling and Analysis",
+      "Advanced Vision and Imaging",
+      "Computational Geometry and Mesh Generation",
+      "Computer Graphics and Visualization Techniques",
+      "Face recognition and analysis",
+      "Generative Adversarial Networks and Image Synthesis"
+    ],
+    "recent_papers": [
+      {
+        "title": "3DShape2VecSet: A 3D Shape Representation for Neural Fields and Generative Diffusion Models",
+        "year": 2023,
+        "url": "https://openalex.org/W4385275714"
+      },
+      {
+        "title": "Advances in Neural Rendering",
+        "year": 2022,
+        "url": "https://openalex.org/W3214712237"
+      },
+      {
+        "title": "GaussianAvatars: Photorealistic Head Avatars with Rigged 3D Gaussians",
+        "year": 2024,
+        "url": "https://openalex.org/W4402753521"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5024379450",
+    "name": "Lichao Mou",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 54,
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Domain Adaptation and Few-Shot Learning",
+      "Remote Sensing and Land Use",
+      "Remote-Sensing Image Classification"
+    ],
+    "recent_papers": [
+      {
+        "title": "Self-Supervised Learning in Remote Sensing: A review",
+        "year": 2022,
+        "url": "https://openalex.org/W4283697304"
+      },
+      {
+        "title": "Bi-Temporal Semantic Reasoning for the Semantic Change Detection in HR Remote Sensing Images",
+        "year": 2022,
+        "url": "https://openalex.org/W3193414609"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5006461848",
+    "name": "Daniel Rueckert",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 147,
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Artificial Intelligence in Healthcare and Education",
+      "Domain Adaptation and Few-Shot Learning",
+      "Explainable Artificial Intelligence (XAI)",
+      "Medical Image Segmentation Techniques",
+      "Multimodal Machine Learning Applications"
+    ],
+    "recent_papers": [
+      {
+        "title": "Interactive and Explainable Region-guided Radiology Report Generation",
+        "year": 2023,
+        "url": "https://openalex.org/W4386065580"
+      },
+      {
+        "title": "Causality-Inspired Single-Source Domain Generalization for Medical Image Segmentation",
+        "year": 2022,
+        "url": "https://openalex.org/W4225673956"
+      },
+      {
+        "title": "Self-Supervised Learning for Few-Shot Medical Image Segmentation",
+        "year": 2022,
+        "url": "https://openalex.org/W4211031152"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5087710605",
+    "name": "Daniel Cremers",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 120,
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Generative Adversarial Networks and Image Synthesis",
+      "Image and Signal Denoising Methods",
+      "Multimodal Machine Learning Applications"
+    ],
+    "recent_papers": [
+      {
+        "title": "An Image is Worth 32 Tokens for Reconstruction and Generation",
+        "year": 2024,
+        "url": "https://openalex.org/W4415800687"
+      },
+      {
+        "title": "Cache Me if You Can: Accelerating Diffusion Models through Block Caching",
+        "year": 2024,
+        "url": "https://openalex.org/W4402816687"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5045382199",
+    "name": "Slobodan Ilić",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 50,
+    "topics": [
+      "3D Shape Modeling and Analysis",
+      "3D Surveying and Cultural Heritage",
+      "Advanced Image and Video Retrieval Techniques"
+    ],
+    "recent_papers": [
+      {
+        "title": "GeoTransformer: Fast and Robust Point Cloud Registration With Geometric Transformer",
+        "year": 2023,
+        "url": "https://openalex.org/W4328007191"
+      },
+      {
+        "title": "Rotation-Invariant Transformer for Point Cloud Matching",
+        "year": 2023,
+        "url": "https://openalex.org/W4386076224"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5003938965",
+    "name": "Jan Stefan Kirschke",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 57,
+    "topics": [
+      "Acute Ischemic Stroke Management",
+      "Brain Tumor Detection and Classification",
+      "Medical Image Segmentation Techniques"
+    ],
+    "recent_papers": [
+      {
+        "title": "ISLES 2022: A multi-center magnetic resonance imaging stroke lesion segmentation dataset",
+        "year": 2022,
+        "url": "https://openalex.org/W4311663126"
+      },
+      {
+        "title": "A large, curated, open-source stroke neuroimaging dataset to improve lesion segmentation algorithms",
+        "year": 2022,
+        "url": "https://openalex.org/W4282962995"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5022524675",
+    "name": "Zhitong Xiong",
+    "university": "Technical University of Munich",
+    "country": "DE",
+    "h_index": 39,
+    "topics": [
+      "Advanced Image and Video Retrieval Techniques",
+      "Advanced Neural Network Applications",
+      "Multimodal Machine Learning Applications",
+      "Remote-Sensing Image Classification"
+    ],
+    "recent_papers": [
+      {
+        "title": "RSVG: Exploring Data and Models for Visual Grounding on Remote Sensing Data",
+        "year": 2023,
+        "url": "https://openalex.org/W4322707256"
+      },
+      {
+        "title": "SkyEyeGPT: Unifying remote sensing vision-language tasks via instruction tuning with large language model",
+        "year": 2025,
+        "url": "https://openalex.org/W4407152340"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5000464666",
+    "name": "Oybek Djuraev",
+    "university": "Tashkent University of Information Technology",
+    "country": "UZ",
+    "h_index": 6,
+    "topics": [
+      "Emotion and Mood Recognition",
+      "Face and Expression Recognition",
+      "Face recognition and analysis",
+      "Handwritten Text Recognition Techniques",
+      "Speech Recognition and Synthesis",
+      "Speech and Audio Processing"
+    ],
+    "recent_papers": [
+      {
+        "title": "Masked Face Emotion Recognition Based on Facial Landmarks and Deep Learning Approaches for Visually Impaired People",
+        "year": 2023,
+        "url": "https://openalex.org/W4317104075"
+      },
+      {
+        "title": "Automatic Speech Recognition Method Based on Deep Learning Approaches for Uzbek Language",
+        "year": 2022,
+        "url": "https://openalex.org/W4280646520"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5062213459",
+    "name": "Sanjar Mirzakhalilov",
+    "university": "Tashkent University of Information Technology",
+    "country": "UZ",
+    "h_index": 14,
+    "topics": [
+      "AI in cancer detection",
+      "Advanced Neural Network Applications",
+      "Brain Tumor Detection and Classification",
+      "Customer churn and segmentation",
+      "Information Retrieval and Search Behavior",
+      "Medical Image Segmentation Techniques",
+      "Recommender Systems and Techniques",
+      "Retinal Imaging and Analysis"
+    ],
+    "recent_papers": [
+      {
+        "title": "Dynamic Focus on Tumor Boundaries: A Lightweight U-Net for MRI Brain Tumor Segmentation",
+        "year": 2024,
+        "url": "https://openalex.org/W4405698660"
+      },
+      {
+        "title": "Accessible AI Diagnostics and Lightweight Brain Tumor Detection on Medical Edge Devices",
+        "year": 2025,
+        "url": "https://openalex.org/W4406305379"
+      },
+      {
+        "title": "Modeling and Applying Implicit Dormant Features for Recommendation via Clustering and Deep Factorization",
+        "year": 2022,
+        "url": "https://openalex.org/W4307703278"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5003417915",
+    "name": "Владимир Борисович Барахнин",
+    "university": "Tashkent University of Information Technology",
+    "country": "UZ",
+    "h_index": 18,
+    "topics": [
+      "Biomedical Text Mining and Ontologies",
+      "Lexicography and Language Studies",
+      "Natural Language Processing Techniques",
+      "Speech Recognition and Synthesis",
+      "Speech and dialogue systems",
+      "Topic Modeling",
+      "Turkic and Altaic Linguistics"
+    ],
+    "recent_papers": [
+      {
+        "title": "Developing named entity recognition algorithms for Uzbek: Dataset insights and implementation",
+        "year": 2024,
+        "url": "https://openalex.org/W4394859529"
+      },
+      {
+        "title": "Automating the Transition from Dialectal to Literary Forms in Uzbek Language Texts: An Algorithmic Perspective",
+        "year": 2023,
+        "url": "https://openalex.org/W4389666665"
+      },
+      {
+        "title": "Building a Comprehensive Uzbek Lexicon: Bridging Dialects for Text Standardization",
+        "year": 2024,
+        "url": "https://openalex.org/W4401350665"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5094023816",
+    "name": "Jakhongir Karimberdiyev",
+    "university": "Tashkent University of Information Technology",
+    "country": "UZ",
+    "h_index": 4,
+    "topics": [
+      "AI in cancer detection",
+      "Advanced Neural Network Applications",
+      "Brain Tumor Detection and Classification",
+      "Computer Science and Engineering",
+      "Parallel Computing and Optimization Techniques"
+    ],
+    "recent_papers": [
+      {
+        "title": "Enhancing Automated Brain Tumor Detection Accuracy Using Artificial Intelligence Approaches for Healthcare Environments",
+        "year": 2024,
+        "url": "https://openalex.org/W4399871672"
+      },
+      {
+        "title": "Deep learning parallel approach using CUDA technology",
+        "year": 2024,
+        "url": "https://openalex.org/W4404790441"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5088054360",
+    "name": "Davlatyor B. Mengliev",
+    "university": "Tashkent University of Information Technology",
+    "country": "UZ",
+    "h_index": 20,
+    "topics": [
+      "Artificial Intelligence in Law",
+      "Biomedical Text Mining and Ontologies",
+      "Digital Humanities and Scholarship",
+      "Emotion and Mood Recognition",
+      "Handwritten Text Recognition Techniques",
+      "Hate Speech and Cyberbullying Detection",
+      "Natural Language Processing Techniques",
+      "Sentiment Analysis and Opinion Mining",
+      "Speech and dialogue systems",
+      "Syntax, Semantics, Linguistic Variation",
+      "Topic Modeling",
+      "Turkic and Altaic Linguistics"
+    ],
+    "recent_papers": [
+      {
+        "title": "An annotated morphological dataset for Uzbek word forms: Towards rule-based and machine learning approaches",
+        "year": 2025,
+        "url": "https://openalex.org/W4410735829"
+      },
+      {
+        "title": "A comprehensive dataset and neural network approach for named entity recognition in the Uzbek language",
+        "year": 2024,
+        "url": "https://openalex.org/W4405586136"
+      },
+      {
+        "title": "Developing NLP Tool for Linguistic Analysis of Turkic Languages",
+        "year": 2022,
+        "url": "https://openalex.org/W4317826600"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5100282445",
+    "name": "Nodirbek Boltayev",
+    "university": "Tashkent University of Information Technology",
+    "country": "UZ",
+    "h_index": 5,
+    "topics": [
+      "Advanced Text Analysis Techniques",
+      "Natural Language Processing Techniques",
+      "Sentiment Analysis and Opinion Mining",
+      "Topic Modeling",
+      "Turkic and Altaic Linguistics"
+    ],
+    "recent_papers": [
+      {
+        "title": "Linguistic Nuances in Text Analysis: TF-IDF Metric’s Algorithm Implementation for the Karakalpak Language Recognition",
+        "year": 2024,
+        "url": "https://openalex.org/W4400449896"
+      },
+      {
+        "title": "Assessing the poetry of a text and its emotional content using a hybrid approach",
+        "year": 2024,
+        "url": "https://openalex.org/W4404791358"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5056036720",
+    "name": "Abdurashid Samijonov",
+    "university": "Tashkent University of Information Technology",
+    "country": "UZ",
+    "h_index": 16,
+    "topics": [
+      "Anatomy and Medical Technology",
+      "Image Enhancement Techniques",
+      "Image and Signal Denoising Methods",
+      "Image and Video Quality Assessment",
+      "Medical Image Segmentation Techniques",
+      "Medical Imaging Techniques and Applications",
+      "Remote Sensing in Agriculture",
+      "Satellite Image Processing and Photogrammetry"
+    ],
+    "recent_papers": [
+      {
+        "title": "Methods for improving contrast of agricultural images",
+        "year": 2023,
+        "url": "https://openalex.org/W4385642080"
+      },
+      {
+        "title": "Algorithm for improving the quality of mixed noisy images",
+        "year": 2024,
+        "url": "https://openalex.org/W4391681755"
+      },
+      {
+        "title": "2D Image Processing Algorithms for Kidney Transplantation",
+        "year": 2023,
+        "url": "https://openalex.org/W7132115286"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5063408915",
+    "name": "Shakhzod Javliev",
+    "university": "Tashkent University of Information Technology",
+    "country": "UZ",
+    "h_index": 9,
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Cloud Computing and Resource Management",
+      "Distributed and Parallel Computing Systems",
+      "Parallel Computing and Optimization Techniques"
+    ],
+    "recent_papers": [
+      {
+        "title": "Parallel Approaches in Deep Learning: Use Parallel Computing",
+        "year": 2023,
+        "url": "https://openalex.org/W4396878678"
+      },
+      {
+        "title": "Analysis and Possibilities of Parallel Approach in Big Data Processing",
+        "year": 2024,
+        "url": "https://openalex.org/W4411936958"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5030992547",
+    "name": "Saida Safibullayevna Beknazarova",
+    "university": "Tashkent University of Information Technology",
+    "country": "UZ",
+    "h_index": 9,
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Face Recognition and Perception",
+      "Face and Expression Recognition",
+      "Face recognition and analysis",
+      "Human Pose and Action Recognition",
+      "Video Surveillance and Tracking Methods"
+    ],
+    "recent_papers": [
+      {
+        "title": "Machine learning method for predicting human movements",
+        "year": 2024,
+        "url": "https://openalex.org/W4404790919"
+      },
+      {
+        "title": "Images processing: Face recognition by neural networks",
+        "year": 2024,
+        "url": "https://openalex.org/W4404148775"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5035673613",
+    "name": "Anvar Kabulov",
+    "university": "National University of Uzbekistan",
+    "country": "UZ",
+    "h_index": 20,
+    "topics": [
+      "Coding theory and cryptography",
+      "Cryptographic Implementations and Security",
+      "Internet Traffic Analysis and Secure E-voting",
+      "Network Packet Processing and Optimization",
+      "Network Security and Intrusion Detection",
+      "Polynomial and algebraic computation"
+    ],
+    "recent_papers": [
+      {
+        "title": "Detection and analysis types of DDoS attack",
+        "year": 2022,
+        "url": "https://openalex.org/W4283207986"
+      },
+      {
+        "title": "Algorithms for Solving Systems of Boolean Equations Based on the Transformation of Logical Expressions",
+        "year": 2026,
+        "url": "https://openalex.org/W7128313708"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5017332595",
+    "name": "Sirojiddin Djuraev",
+    "university": "National University of Uzbekistan",
+    "country": "UZ",
+    "h_index": 8,
+    "topics": [
+      "Adversarial Robustness in Machine Learning",
+      "Blockchain Technology Applications and Security",
+      "Electric Vehicles and Infrastructure",
+      "Internet Traffic Analysis and Secure E-voting",
+      "Network Packet Processing and Optimization",
+      "Network Security and Intrusion Detection",
+      "Smart Grid Security and Resilience",
+      "UAV Applications and Optimization"
+    ],
+    "recent_papers": [
+      {
+        "title": "An Intelligent Framework for Cyber–Physical Satellite System and IoT-Aided Aerial Vehicle Security Threat Detection",
+        "year": 2023,
+        "url": "https://openalex.org/W4385811952"
+      },
+      {
+        "title": "Securing Smart Contracts in Fog Computing: Machine Learning-Based Attack Detection for Registration and Resource Access Granting",
+        "year": 2024,
+        "url": "https://openalex.org/W4392939943"
+      },
+      {
+        "title": "IoTTPS: Ensemble RKSVM Model-Based Internet of Things Threat Protection System",
+        "year": 2023,
+        "url": "https://openalex.org/W4384341121"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5002784346",
+    "name": "Nilufar Z. Abdurakhmonova",
+    "university": "National University of Uzbekistan",
+    "country": "UZ",
+    "h_index": 19,
+    "topics": [
+      "Biomedical Text Mining and Ontologies",
+      "Emotion and Mood Recognition",
+      "Handwritten Text Recognition Techniques",
+      "Information Retrieval and Search Behavior",
+      "Lexicography and Language Studies",
+      "Linguistics and Language Studies",
+      "Natural Language Processing Techniques",
+      "Sentiment Analysis and Opinion Mining",
+      "Topic Modeling",
+      "Turkic and Altaic Linguistics",
+      "Web Data Mining and Analysis"
+    ],
+    "recent_papers": [
+      {
+        "title": "Developing named entity recognition algorithms for Uzbek: Dataset insights and implementation",
+        "year": 2024,
+        "url": "https://openalex.org/W4394859529"
+      },
+      {
+        "title": "Applying Web Crawler Technologies for Compiling Parallel Corpora as one Stage of Natural Language Processing",
+        "year": 2022,
+        "url": "https://openalex.org/W4308069867"
+      },
+      {
+        "title": "Developing NLP Tool for Linguistic Analysis of Turkic Languages",
+        "year": 2022,
+        "url": "https://openalex.org/W4317826600"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5081904563",
+    "name": "Mersaid M. Aripov",
+    "university": "National University of Uzbekistan",
+    "country": "UZ",
+    "h_index": 14,
+    "topics": [
+      "Natural Language Processing Techniques",
+      "Sentiment Analysis and Opinion Mining",
+      "Syntax, Semantics, Linguistic Variation",
+      "Topic Modeling"
+    ],
+    "recent_papers": [
+      {
+        "title": "UzABSA: Aspect-Based Sentiment Analysis for the Uzbek Language",
+        "year": 2024,
+        "url": "https://openalex.org/W7131794395"
+      },
+      {
+        "title": "UzUDT: Uzbek Universal Dependencies Treebank",
+        "year": 2026,
+        "url": "https://openalex.org/W7160036925"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5143648973",
+    "name": "Alisher Ubaydullayev",
+    "university": "National University of Uzbekistan",
+    "country": "UZ",
+    "h_index": 3,
+    "topics": [
+      "Artificial Intelligence in Education",
+      "Artificial Intelligence in Law",
+      "Educational Technology and Assessment",
+      "Intelligent Tutoring Systems and Adaptive Learning",
+      "Natural Language Processing Techniques",
+      "Topic Modeling"
+    ],
+    "recent_papers": [
+      {
+        "title": "A Development of AI Connected System with Adaptive Assessments Method for Evaluation Methods in Education Field",
+        "year": 2024,
+        "url": "https://openalex.org/W4401453293"
+      },
+      {
+        "title": "Automated Recognition of Named Entities and Dialect Standardization in Uzbek Legal Texts",
+        "year": 2024,
+        "url": "https://openalex.org/W4405786767"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5111517904",
+    "name": "Irfanud Din",
+    "university": "National University of Uzbekistan",
+    "country": "UZ",
+    "h_index": 17,
+    "topics": [
+      "AI in cancer detection",
+      "Advanced Malware Detection Techniques",
+      "Advanced Neural Network Applications",
+      "Advanced Software Engineering Methodologies",
+      "Anomaly Detection Techniques and Applications",
+      "Artificial Intelligence in Healthcare",
+      "Augmented Reality Applications",
+      "Biometric Identification and Security",
+      "Context-Aware Activity Recognition Systems",
+      "Cutaneous Melanoma Detection and Management",
+      "Data Mining and Machine Learning Applications",
+      "Domain Adaptation and Few-Shot Learning",
+      "EEG and Brain-Computer Interfaces",
+      "Explainable Artificial Intelligence (XAI)",
+      "Hand Gesture Recognition Systems",
+      "Handwritten Text Recognition Techniques",
+      "Human Pose and Action Recognition",
+      "Imbalanced Data Classification Techniques",
+      "Internet of Things and AI",
+      "IoT and Edge/Fog Computing",
+      "Medical Image Segmentation Techniques",
+      "Mobile Ad Hoc Networks",
+      "Mobile Learning in Education",
+      "Mobile and Web Applications",
+      "Multi-Criteria Decision Making",
+      "Multimedia Learning Systems",
+      "Network Security and Intrusion Detection",
+      "Network Traffic and Congestion Control",
+      "Privacy-Preserving Technologies in Data",
+      "Radiomics and Machine Learning in Medical Imaging",
+      "Software Engineering Research",
+      "Software Engineering Techniques and Practices",
+      "Spam and Phishing Detection",
+      "Stochastic Gradient Optimization Techniques",
+      "Text and Document Classification Technologies",
+      "UAV Applications and Optimization",
+      "User Authentication and Security Systems",
+      "Vehicular Ad Hoc Networks (VANETs)",
+      "Wireless Networks and Protocols"
+    ],
+    "recent_papers": [
+      {
+        "title": "Artificial Intelligence-Based Classification of CT Images Using a Hybrid SpinalZFNet",
+        "year": 2024,
+        "url": "https://openalex.org/W4401755272"
+      },
+      {
+        "title": "An Enhanced Artificial Intelligence and Deep Learning Assisted Breast Cancer Classification and Diagnosis Based on the Internet of Medical Things (IOMTs)",
+        "year": 2025,
+        "url": "https://openalex.org/W4417147634"
+      },
+      {
+        "title": "An Efficient Human Activity Recognition (HAR) Model Based on Convolutional Neural Networks for Computing Devices Aiming to Reduce Latency and Tackle the Inactivity of Gadgets",
+        "year": 2025,
+        "url": "https://openalex.org/W7110907610"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5087889749",
+    "name": "Islambek Saymanov",
+    "university": "National University of Uzbekistan",
+    "country": "UZ",
+    "h_index": 12,
+    "topics": [
+      "3D Shape Modeling and Analysis",
+      "3D Surveying and Cultural Heritage",
+      "Advanced Algebra and Logic",
+      "Advanced Data Compression Techniques",
+      "Advanced Neural Network Applications",
+      "Advanced Steganography and Watermarking Techniques",
+      "Brain Tumor Detection and Classification",
+      "Cell Image Analysis Techniques",
+      "Coding theory and cryptography",
+      "Complexity and Algorithms in Graphs",
+      "Computer Science and Engineering",
+      "Cryptographic Implementations and Security",
+      "Data Mining and Machine Learning Applications",
+      "Digital Imaging for Blood Diseases",
+      "Internet Traffic Analysis and Secure E-voting",
+      "Internet of Things and AI",
+      "Logic, Reasoning, and Knowledge",
+      "Machine Learning and Algorithms",
+      "Mathematical Control Systems and Analysis",
+      "Medical Image Segmentation Techniques",
+      "Multi-Criteria Decision Making",
+      "Network Packet Processing and Optimization",
+      "Network Security and Intrusion Detection",
+      "Neural Networks and Applications",
+      "Polynomial and algebraic computation",
+      "Robotics and Sensor-Based Localization",
+      "Rough Sets and Fuzzy Logic",
+      "Smart Agriculture and AI",
+      "Software-Defined Networks and 5G",
+      "semigroups and automata theory"
+    ],
+    "recent_papers": [
+      {
+        "title": "Logical automatic implementation of steganographic coding algorithms",
+        "year": 2024,
+        "url": "https://openalex.org/W4394016071"
+      },
+      {
+        "title": "Synthesis of Optimal Correction Functions in the Class of Disjunctive Normal Forms",
+        "year": 2024,
+        "url": "https://openalex.org/W4400349997"
+      },
+      {
+        "title": "Algebraic Recognition Approach in IoT Ecosystem",
+        "year": 2024,
+        "url": "https://openalex.org/W4393944465"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5018230757",
+    "name": "Raima Kh. Shirinova",
+    "university": "National University of Uzbekistan",
+    "country": "UZ",
+    "h_index": 6,
+    "topics": [
+      "Digital Humanities and Scholarship",
+      "Natural Language Processing Techniques",
+      "Text and Document Classification Technologies",
+      "Topic Modeling"
+    ],
+    "recent_papers": [
+      {
+        "title": "Automated Detection of Allusions in Uzbek Language: A Computational Approach",
+        "year": 2024,
+        "url": "https://openalex.org/W4405786319"
+      },
+      {
+        "title": "Leveraging mBERT with Rule-Driven Pre-Processing for Domain-Specific Karakalpak Text Classification",
+        "year": 2025,
+        "url": "https://openalex.org/W4415524501"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5106312473",
+    "name": "Aybibi R. Iskandarova",
+    "university": "National University of Uzbekistan",
+    "country": "UZ",
+    "h_index": 4,
+    "topics": [
+      "Lexicography and Language Studies",
+      "Natural Language Processing Techniques",
+      "Topic Modeling",
+      "Turkic and Altaic Linguistics"
+    ],
+    "recent_papers": [
+      {
+        "title": "Building a Comprehensive Uzbek Lexicon: Bridging Dialects for Text Standardization",
+        "year": 2024,
+        "url": "https://openalex.org/W4401350665"
+      },
+      {
+        "title": "Developing a Word Classification Algorithm for Turkic Languages with PoS Tagging",
+        "year": 2025,
+        "url": "https://openalex.org/W4417472899"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5114621130",
+    "name": "Alavutdinova Nadira Ganiyevna",
+    "university": "National University of Uzbekistan",
+    "country": "UZ",
+    "h_index": 3,
+    "topics": [
+      "Natural Language Processing Techniques",
+      "Speech and dialogue systems",
+      "Syntax, Semantics, Linguistic Variation",
+      "Turkic and Altaic Linguistics"
+    ],
+    "recent_papers": [
+      {
+        "title": "Methods of Morphological and Syntactic Analysis for the Uzbek Language",
+        "year": 2025,
+        "url": "https://openalex.org/W4415524261"
+      },
+      {
+        "title": "A Morphological Tagging Model of the Uzbek Language in the Universal Dependencies Format",
+        "year": 2025,
+        "url": "https://openalex.org/W4415524546"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5004350534",
+    "name": "Danish Shehzad",
+    "university": "National University of Uzbekistan",
+    "country": "UZ",
+    "h_index": 12,
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Adversarial Robustness in Machine Learning",
+      "Explainable Artificial Intelligence (XAI)",
+      "Network Security and Intrusion Detection",
+      "Remote-Sensing Image Classification",
+      "Spectroscopy and Chemometric Analyses"
+    ],
+    "recent_papers": [
+      {
+        "title": "A Spiking and Memory-Enhanced State-Space Model for Hyperspectral Image Classification",
+        "year": 2026,
+        "url": "https://openalex.org/W7128607489"
+      },
+      {
+        "title": "A Spiking and Memory-Enhanced State-Space Model for Hyperspectral Image Classification",
+        "year": 2026,
+        "url": "https://openalex.org/W7128607489"
+      },
+      {
+        "title": "Supplementary data for: Explainable intrusion detection in IoT and automotive telematics: a systematic review of reliability and deployment evidence",
+        "year": 2026,
+        "url": "https://openalex.org/W7241653974"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5086327079",
+    "name": "Mohamed Uvaze Ahamed Ayoobkhan",
+    "university": "New Uzbekistan University",
+    "country": "UZ",
+    "h_index": 12,
+    "topics": [
+      "Artificial Intelligence Applications",
+      "Data Mining and Machine Learning Applications",
+      "Machine Learning and Data Classification",
+      "Machine Learning and ELM",
+      "Natural Language Processing Techniques",
+      "Topic Modeling"
+    ],
+    "recent_papers": [
+      {
+        "title": "Deep Learning in ChatGPT - A Survey",
+        "year": 2023,
+        "url": "https://openalex.org/W4377969438"
+      },
+      {
+        "title": "Enhancing Energy Efficiency and Classification Modeling Through a Combined Approach of LightGBM and Stratified KFold Cross-Validation",
+        "year": 2024,
+        "url": "https://openalex.org/W4392369243"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5029144735",
+    "name": "Shirali Kadyrov",
+    "university": "New Uzbekistan University",
+    "country": "UZ",
+    "h_index": 14,
+    "topics": [
+      "Advanced Graph Neural Networks",
+      "Advanced Neural Network Applications",
+      "Adversarial Robustness in Machine Learning",
+      "Authorship Attribution and Profiling",
+      "Digital Media Forensic Detection",
+      "Domain Adaptation and Few-Shot Learning",
+      "Emotion and Mood Recognition",
+      "Graph Theory and Algorithms",
+      "Image Processing Techniques and Applications",
+      "Machine Learning and ELM",
+      "Medical Image Segmentation Techniques",
+      "Natural Language Processing Techniques",
+      "Neural Networks and Applications",
+      "Speech Recognition and Synthesis",
+      "Speech and Audio Processing",
+      "Stochastic Gradient Optimization Techniques",
+      "Text and Document Classification Technologies",
+      "Topic Modeling",
+      "Topological and Geometric Data Analysis"
+    ],
+    "recent_papers": [
+      {
+        "title": "Text Classification for AI Generated Content with Machine Learning and Deep Learning Models",
+        "year": 2025,
+        "url": "https://openalex.org/W4413886244"
+      },
+      {
+        "title": "Systematic Survey of Deep Fuzzy Computer Vision in Biomedical Research",
+        "year": 2024,
+        "url": "https://openalex.org/W4404165905"
+      },
+      {
+        "title": "Multi-Class Detection of Humanized AI Text Using Machine Learning and Transformer Models",
+        "year": 2025,
+        "url": "https://openalex.org/W7123348685"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5041521633",
+    "name": "Sharareh Alipour",
+    "university": "New Uzbekistan University",
+    "country": "UZ",
+    "h_index": 8,
+    "topics": [
+      "Advanced Graph Theory Research",
+      "Complexity and Algorithms in Graphs",
+      "Game Theory and Voting Systems",
+      "Graph Theory and Algorithms",
+      "Optimization and Search Problems"
+    ],
+    "recent_papers": [
+      {
+        "title": "Distributed Dominating Set With Optimal Rounds and Message Size in Bounded Arboricity Graphs",
+        "year": 2026,
+        "url": "https://openalex.org/W7167733594"
+      },
+      {
+        "title": "Robust Multiagent Collaboration Through Weighted Max-Min T-Joins",
+        "year": 2026,
+        "url": "https://openalex.org/W7162247306"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5078715775",
+    "name": "Sejuti Rahman",
+    "university": "New Uzbekistan University",
+    "country": "UZ",
+    "h_index": 13,
+    "topics": [
+      "AI-based Problem Solving and Planning",
+      "Artificial Intelligence in Games",
+      "Emotion and Mood Recognition",
+      "Functional Brain Connectivity Studies",
+      "Image Retrieval and Classification Techniques",
+      "Mental Health Research Topics",
+      "Mental Health via Writing",
+      "Multimodal Machine Learning Applications",
+      "Reinforcement Learning in Robotics",
+      "Topological and Geometric Data Analysis",
+      "Treatment of Major Depression",
+      "Visual Attention and Saliency Detection"
+    ],
+    "recent_papers": [
+      {
+        "title": "MF-GCN: A Multi-Frequency Graph Convolutional Network for Tri-Modal Depression Detection Using Eye-Tracking, Facial, and Acoustic Features",
+        "year": 2025,
+        "url": "https://openalex.org/W7106323889"
+      },
+      {
+        "title": "Was the Model Given the Right Action? Auditing and Repairing Action Interfaces in Navigation World Models",
+        "year": 2026,
+        "url": "https://openalex.org/W7240047311"
+      },
+      {
+        "title": "GRAFF-MM : Graph-Frequency Filtering for Multi-Modal Memorability Prediction",
+        "year": 2026,
+        "url": "https://openalex.org/W7222113386"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5047902241",
+    "name": "Muhammad Zeeshan Mirza",
+    "university": "New Uzbekistan University",
+    "country": "UZ",
+    "h_index": 16,
+    "topics": [
+      "Artificial Intelligence Applications",
+      "Construction Project Management and Performance",
+      "Innovative Human-Technology Interaction",
+      "Software Engineering Techniques and Practices",
+      "Sustainable Supply Chain Management",
+      "Usability and User Interface Design"
+    ],
+    "recent_papers": [
+      {
+        "title": "Exploring Human-Centered Design Barriers in AI Powered MVPs: A Study from Emerging Market Startups",
+        "year": 2025,
+        "url": "https://openalex.org/W4415672509"
+      },
+      {
+        "title": "The Interconnection between Agile Project Management and Triple Bottom Line Performance: A Conceptual Framework for Sustainable Business Growth",
+        "year": 2026,
+        "url": "https://openalex.org/W7223319378"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5012207220",
+    "name": "Mohammad Sabokrou",
+    "university": "New Uzbekistan University",
+    "country": "UZ",
+    "h_index": 31,
+    "topics": [
+      "Adversarial Robustness in Machine Learning",
+      "Multimodal Machine Learning Applications",
+      "Music and Audio Processing",
+      "Phonetics and Phonology Research",
+      "Security and Verification in Computing",
+      "Speech Recognition and Synthesis",
+      "Speech and Audio Processing"
+    ],
+    "recent_papers": [
+      {
+        "title": "Transferable Adversarial Robustness for Speech Foundation Models via Hierarchical Stabilization",
+        "year": 2026,
+        "url": "https://openalex.org/W7220675724"
+      },
+      {
+        "title": "Robustness After Specialization: Installing Adversarial Robustness in Speech Foundation Model Descendants",
+        "year": 2026,
+        "url": "https://openalex.org/W7254011537"
+      },
+      {
+        "title": "Not All Token Flips Matter: Measuring Functional Fragility of Neural Speech Tokenizers",
+        "year": 2026,
+        "url": "https://openalex.org/W7254346491"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  },
+  {
+    "professor_id": "A5100744823",
+    "name": "Amir Jafari",
+    "university": "New Uzbekistan University",
+    "country": "UZ",
+    "h_index": 6,
+    "topics": [
+      "Advanced Combinatorial Mathematics",
+      "Advanced Graph Theory Research",
+      "Complexity and Algorithms in Graphs",
+      "Graph Labeling and Dimension Problems",
+      "Limits and Structures in Graph Theory"
+    ],
+    "recent_papers": [
+      {
+        "title": "The List Edge-Coloring Conjecture for New Infinite Families",
+        "year": 2026,
+        "url": "https://openalex.org/W7204209366"
+      },
+      {
+        "title": "Terminal cuts, circular flows and fractional colorings",
+        "year": 2026,
+        "url": "https://openalex.org/W7254393905"
+      },
+      {
+        "title": "Circular Flows and Modular Orientations of Signed Graphs",
+        "year": 2026,
+        "url": "https://openalex.org/W7254239313"
+      }
+    ],
+    "source": "openalex_unclaimed"
+  }
+]
