@@ -2,6 +2,7 @@ package com.researchhub.backend.project;
 
 import com.researchhub.backend.common.ApiResponse;
 import com.researchhub.backend.common.ApiResponsePage;
+import com.researchhub.backend.matching.MlMatchingClient;
 
 import lombok.RequiredArgsConstructor;
 
@@ -13,9 +14,11 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
-import java.util.Collections;
 import java.util.List;
+import java.util.Map;
 import java.util.UUID;
+import java.util.function.Function;
+import java.util.stream.Collectors;
 
 @RestController
 @RequestMapping("/projects")
@@ -23,6 +26,9 @@ import java.util.UUID;
 public class ProjectController {
 
     private final ProjectService projectService;
+    private final MlMatchingClient mlMatchingClient;
+
+    public record MatchedProjectResponse(ProjectResponse project, double matchScore) {}
 
     @GetMapping
     public ResponseEntity<ApiResponsePage<ProjectResponse>> getProjects(
@@ -40,6 +46,40 @@ public class ProjectController {
         );
         Page<ProjectResponse> projects = projectService.getProjects(pageable, professorId, status, search, tags);
         return ResponseEntity.ok(new ApiResponsePage<>(projects));
+    }
+
+    @GetMapping("/match")
+    public ResponseEntity<ApiResponse<List<MatchedProjectResponse>>> matchProjects(
+        @RequestParam String q,
+        @RequestParam(defaultValue = "10") int topK,
+        @RequestParam(defaultValue = "0.43") double minScore
+    ) {
+        // Fetch up to 100 active projects to rank semantically
+        Pageable pageable = PageRequest.of(0, 100, Sort.by("createdAt").descending());
+        List<ProjectResponse> openProjects = projectService
+            .getProjects(pageable, null, "OPEN", null, null)
+            .getContent();
+
+        Map<UUID, ProjectResponse> byId = openProjects.stream()
+            .collect(Collectors.toMap(ProjectResponse::id, Function.identity()));
+
+        List<MatchedProjectResponse> ranked = mlMatchingClient
+            .matchProjects(q, openProjects, topK, minScore)
+            .stream()
+            .filter(item -> byId.containsKey(item.id()))
+            .map(item -> new MatchedProjectResponse(byId.get(item.id()), item.match_score()))
+            .toList();
+
+        return ResponseEntity.ok(new ApiResponse<>(ranked));
+    }
+
+    @GetMapping("/match/faculty")
+    public ResponseEntity<ApiResponse<MlMatchingClient.FacultyMatchResponse>> matchFacultyFallback(
+        @RequestParam String q,
+        @RequestParam(defaultValue = "5") int topK,
+        @RequestParam(required = false) String country
+    ) {
+        return ResponseEntity.ok(new ApiResponse<>(mlMatchingClient.matchFaculty(q, topK, country)));
     }
 
     @PostMapping

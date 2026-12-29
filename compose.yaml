@@ -20,12 +20,29 @@ services:
     environment:
       # Overrides datasource in application.yaml
       SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/appdb
+      ML_SERVICE_URL: http://ml-service:8001
     ## Reachable from this machine only
     ports:
       - "127.0.0.1:8080:8080"
     depends_on:
       db:
         condition: service_healthy
+    networks:
+      - appnet
+
+  ml-service:
+    image: rh-ml-service
+    build:
+      context: ./ml-service
+    container_name: ml-service
+    environment:
+      EMBEDDING_MODEL: BAAI/bge-m3
+      ENABLE_OPENALEX_FALLBACK: "true"
+    volumes:
+      - hf_cache:/root/.cache/huggingface
+    # Reachable from this machine only
+    ports:
+      - "127.0.0.1:8001:8001"
     networks:
       - appnet
 
@@ -64,6 +81,7 @@ services:
 
 volumes:
   postgres_data:
+  hf_cache:
 
 networks:
   appnet:

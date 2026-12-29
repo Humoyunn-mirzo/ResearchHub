@@ -137,3 +137,72 @@ export async function closeProject(id: string): Promise<Project> {
   const raw = body.data ?? response.data
   return mapBackendProjectToFrontend(raw as Record<string, unknown>)
 }
+
+export type MatchedProject = {
+  project: Project
+  matchScore: number
+}
+
+export type FacultyPaper = {
+  title: string
+  year?: number | null
+  url?: string | null
+}
+
+export type FacultyMatchItem = {
+  professor_id: string
+  name: string
+  university: string
+  country: string
+  h_index: number
+  topics: string[]
+  recent_papers: FacultyPaper[]
+  source: string
+  match_score: number
+}
+
+export type FacultyMatchResponse = {
+  query: string
+  model: string
+  fallback_enabled: boolean
+  latency_ms: number
+  results: FacultyMatchItem[]
+}
+
+export async function matchProjectsAI(
+  q: string,
+  topK = 10,
+  minScore = 0.43
+): Promise<MatchedProject[]> {
+  const response = await apiClient.get('/projects/match', {
+    params: { q, topK, minScore },
+  })
+  const body = response.data as {
+    data?: Array<{ project: Record<string, unknown>; matchScore: number }>
+  }
+  const items = Array.isArray(body.data) ? body.data : []
+  return items.map((item) => ({
+    project: mapBackendProjectToFrontend(item.project),
+    matchScore: Number(item.matchScore ?? 0),
+  }))
+}
+
+export async function matchFacultyFallback(
+  q: string,
+  topK = 5,
+  country?: string
+): Promise<FacultyMatchResponse> {
+  const response = await apiClient.get('/projects/match/faculty', {
+    params: cleanParams({ q, topK, country }),
+  })
+  const body = response.data as { data?: FacultyMatchResponse }
+  return (
+    body.data ?? {
+      query: q,
+      model: 'unavailable',
+      fallback_enabled: false,
+      latency_ms: 0,
+      results: [],
+    }
+  )
+}
