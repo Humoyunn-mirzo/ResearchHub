@@ -3,9 +3,12 @@ package com.researchhub.backend.matching;
 import com.researchhub.backend.project.ProjectResponse;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.http.client.JdkClientHttpRequestFactory;
 import org.springframework.stereotype.Component;
 import org.springframework.web.client.RestClient;
 
+import java.net.http.HttpClient;
+import java.time.Duration;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
@@ -19,12 +22,18 @@ public class MlMatchingClient {
     public MlMatchingClient(
         @Value("${ml.service.url:http://localhost:8001}") String baseUrl
     ) {
+        HttpClient httpClient = HttpClient.newBuilder()
+            .version(HttpClient.Version.HTTP_1_1)
+            .connectTimeout(Duration.ofSeconds(5))
+            .build();
+        JdkClientHttpRequestFactory requestFactory = new JdkClientHttpRequestFactory(httpClient);
+        requestFactory.setReadTimeout(Duration.ofSeconds(15));
+
         this.restClient = RestClient.builder()
             .baseUrl(baseUrl)
+            .requestFactory(requestFactory)
             .build();
     }
-
-    // --- DTOs matching FastAPI ml-service/app/schemas.py ---
 
     public record ProjectMatchItem(
         UUID id,

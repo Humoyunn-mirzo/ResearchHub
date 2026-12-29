@@ -53,3 +53,6 @@ bin/
 __pycache__/
 *.pyc
 .DS_Store
+
+compose.override.yaml
+nginx/nginx.local.conf
