@@ -112,8 +112,9 @@ export function ProjectsList() {
         <div className="text-sm text-muted-foreground">
           {activeAiSearch ? (
             <span>
-              AI Semantic Match (BGE-M3 EN/UZ): {aiProjects.length} active project
-              {aiProjects.length === 1 ? '' : 's'} ranked
+              {t(aiProjects.length === 1 ? 'projects.aiRankedOne' : 'projects.aiRankedMany', {
+                count: aiProjects.length,
+              })}
             </span>
           ) : data ? (
             <span>{t('projects.showing', { shown: data.data.length, total: data.total })}</span>
@@ -131,7 +132,7 @@ export function ProjectsList() {
             className="gap-1.5"
           >
             <Sparkles className="h-4 w-4" />
-            {aiMode ? 'AI Smart Search: ON' : 'AI Smart Search'}
+            {aiMode ? t('projects.aiToggleOn') : t('projects.aiToggleOff')}
           </Button>
           <Button
             variant="outline"
@@ -163,24 +164,20 @@ export function ProjectsList() {
           <Input
             type="text"
             placeholder={
-              aiMode
-                ? 'Describe your research interest in English or Uzbek (e.g. "tibbiy tasvirlarni tahlil qilish")...'
-                : t('projects.searchPlaceholder')
+              aiMode ? t('projects.aiSearchPlaceholder') : t('projects.searchPlaceholder')
             }
             value={searchInput}
             onChange={(e) => setSearchInput(e.target.value)}
             className="pl-10"
           />
         </div>
-        <Button type="submit">{aiMode ? 'AI Match' : t('common.search')}</Button>
+        <Button type="submit">{aiMode ? t('projects.aiMatchButton') : t('common.search')}</Button>
       </form>
 
       {/* AI Mode Options */}
       {aiMode && (
         <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-primary/20 bg-primary/5 px-4 py-2.5 text-sm">
-          <span className="text-muted-foreground">
-            Multilingual neural retrieval powered by <strong>BGE-M3</strong> (English &amp; Uzbek).
-          </span>
+          <span className="text-muted-foreground">{t('projects.aiBanner')}</span>
           <label className="flex cursor-pointer items-center gap-2 font-medium">
             <input
               type="checkbox"
@@ -188,7 +185,7 @@ export function ProjectsList() {
               onChange={(e) => setShowFacultyFallback(e.target.checked)}
               className="h-4 w-4 rounded border-input"
             />
-            Show verified OpenAlex faculty mentors
+            {t('projects.aiShowFaculty')}
           </label>
         </div>
       )}
@@ -304,7 +301,7 @@ export function ProjectsList() {
         <div className="space-y-8">
           {/* Active Projects Semantic Matches */}
           <div className="space-y-4">
-            <h2 className="text-lg font-semibold">Matching Active Projects</h2>
+            <h2 className="text-lg font-semibold">{t('projects.aiMatchingProjects')}</h2>
             {aiLoading ? (
               <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {Array.from({ length: 3 }).map((_, i) => (
@@ -318,7 +315,7 @@ export function ProjectsList() {
                     <div className="mb-1.5 flex items-center justify-end">
                       <Badge variant="secondary" className="gap-1 text-xs">
                         <Sparkles className="h-3 w-3" />
-                        {Math.round(matchScore * 100)}% match
+                        {t('projects.aiMatchPercent', { percent: Math.round(matchScore * 100) })}
                       </Badge>
                     </div>
                     <ProjectCard project={project} />
@@ -327,7 +324,7 @@ export function ProjectsList() {
               </div>
             ) : (
               <div className="rounded-lg border border-dashed p-8 text-center text-sm text-muted-foreground">
-                No active recruiting projects matched above the confidence threshold for &ldquo;{aiQuery}&rdquo;.
+                {t('projects.aiNoProjects', { query: aiQuery })}
               </div>
             )}
           </div>
@@ -338,7 +335,7 @@ export function ProjectsList() {
               <div className="flex items-center justify-between">
                 <h2 className="flex items-center gap-2 text-lg font-semibold">
                   <GraduationCap className="h-5 w-5 text-primary" />
-                  Verified Faculty Mentors (OpenAlex Fallback)
+                  {t('projects.aiFacultyHeading')}
                 </h2>
                 {facultyFallback?.latency_ms ? (
                   <span className="text-xs text-muted-foreground">
@@ -365,11 +362,14 @@ export function ProjectsList() {
                           <div>
                             <h3 className="font-semibold">{prof.name}</h3>
                             <p className="text-sm text-muted-foreground">
-                              {prof.university} · {prof.country} · h-index {prof.h_index}
+                              {prof.university} · {prof.country} ·{' '}
+                              {t('projects.aiHIndex', { value: prof.h_index })}
                             </p>
                           </div>
                           <Badge variant="secondary" className="shrink-0">
-                            {Math.round(prof.match_score * 100)}% match
+                            {t('projects.aiMatchPercent', {
+                              percent: Math.round(prof.match_score * 100),
+                            })}
                           </Badge>
                         </div>
 
@@ -385,7 +385,9 @@ export function ProjectsList() {
 
                         {prof.recent_papers[0] && (
                           <div className="pt-2 text-xs text-muted-foreground">
-                            <span className="font-medium text-foreground">Recent work: </span>
+                            <span className="font-medium text-foreground">
+                              {t('projects.aiRecentWork')}{' '}
+                            </span>
                             {prof.recent_papers[0].url ? (
                               <a
                                 href={prof.recent_papers[0].url}
@@ -407,7 +409,7 @@ export function ProjectsList() {
                 </div>
               ) : (
                 <div className="rounded-lg border border-dashed p-6 text-center text-sm text-muted-foreground">
-                  No verified faculty fallback results available right now.
+                  {t('projects.aiNoFaculty')}
                 </div>
               )}
             </div>

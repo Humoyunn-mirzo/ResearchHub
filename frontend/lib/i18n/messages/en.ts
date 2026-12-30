@@ -132,6 +132,26 @@ export const en = {
   'projects.spots': '{current}/{max} spots',
   'projects.statusOpen': 'Open',
   'projects.statusClosed': 'Closed',
+  'projects.aiToggleOff': 'AI Smart Search',
+  'projects.aiToggleOn': 'AI Smart Search: ON',
+  'projects.aiMatchButton': 'AI Match',
+  'projects.aiSearchPlaceholder':
+    'Describe your research interest in English or Uzbek (e.g. "tibbiy tasvirlarni tahlil qilish")…',
+  'projects.aiBanner':
+    'Multilingual neural retrieval powered by BGE-M3 (English & Uzbek).',
+  'projects.aiShowFaculty': 'Show verified OpenAlex faculty mentors',
+  'projects.aiRankedOne':
+    'AI Semantic Match (BGE-M3 EN/UZ): {count} active project ranked',
+  'projects.aiRankedMany':
+    'AI Semantic Match (BGE-M3 EN/UZ): {count} active projects ranked',
+  'projects.aiMatchingProjects': 'Matching Active Projects',
+  'projects.aiMatchPercent': '{percent}% match',
+  'projects.aiNoProjects':
+    'No active recruiting projects matched above the confidence threshold for “{query}”.',
+  'projects.aiFacultyHeading': 'Verified Faculty Mentors (OpenAlex Fallback)',
+  'projects.aiHIndex': 'h-index {value}',
+  'projects.aiRecentWork': 'Recent work:',
+  'projects.aiNoFaculty': 'No verified faculty fallback results available right now.',
 
   // ------------------------------------------------------------- rankings
   'rankings.title': 'Rankings',

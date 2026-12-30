@@ -19,6 +19,7 @@ services:
     # Listed one by one so the database superuser password never reaches the app
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/appdb
+      ML_SERVICE_URL: http://ml-service:8001
       DB_USER: ${DB_USER:?set DB_USER in .env}
       DB_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
       JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in .env}
@@ -32,6 +33,19 @@ services:
     networks:
       - appnet
       - dbnet
+
+  ml-service:
+    image: ghcr.io/${GITHUB_OWNER}/researchhub-ml-service:latest
+    container_name: ml-service
+    restart: unless-stopped
+    environment:
+      EMBEDDING_MODEL: BAAI/bge-m3
+      ENABLE_OPENALEX_FALLBACK: "true"
+    volumes:
+      - hf_cache:/root/.cache/huggingface
+    # No published port: only backend talks to ml-service over appnet
+    networks:
+      - appnet
 
   db:
     image: postgres:16
@@ -76,6 +90,7 @@ services:
 
 volumes:
   postgres_data:
+  hf_cache:
 
 networks:
   appnet:
