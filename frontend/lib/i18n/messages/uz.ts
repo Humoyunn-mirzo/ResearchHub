@@ -131,6 +131,26 @@ export const uz: Messages = {
   'projects.spots': "{current}/{max} o'rin",
   'projects.statusOpen': 'Ochiq',
   'projects.statusClosed': 'Yopiq',
+  'projects.aiToggleOff': 'AI aqlli qidiruv',
+  'projects.aiToggleOn': 'AI aqlli qidiruv: YOQILGAN',
+  'projects.aiMatchButton': 'AI moslashtirish',
+  'projects.aiSearchPlaceholder':
+    "Ilmiy qiziqishingizni o'zbek yoki ingliz tilida yozing (masalan: \"tibbiy tasvirlarni tahlil qilish\")…",
+  'projects.aiBanner':
+    "BGE-M3 asosidagi ko'p tilli neyron qidiruv (o'zbek va ingliz tillarida).",
+  'projects.aiShowFaculty': "Tasdiqlangan OpenAlex professor-mentorlarini ko'rsatish",
+  'projects.aiRankedOne':
+    "AI semantik moslik (BGE-M3 EN/UZ): {count} ta faol loyiha saralandi",
+  'projects.aiRankedMany':
+    "AI semantik moslik (BGE-M3 EN/UZ): {count} ta faol loyiha saralandi",
+  'projects.aiMatchingProjects': 'Mos keluvchi faol loyihalar',
+  'projects.aiMatchPercent': '{percent}% moslik',
+  'projects.aiNoProjects':
+    "“{query}” so'rovi bo'yicha mos keluvchi faol loyihalar topilmadi.",
+  'projects.aiFacultyHeading': 'Tasdiqlangan professor-mentorlar (OpenAlex bazasi)',
+  'projects.aiHIndex': 'h-indeks {value}',
+  'projects.aiRecentWork': "So'nggi ilmiy ish:",
+  'projects.aiNoFaculty': "Hozircha tasdiqlangan professor-mentorlar bo'yicha natijalar mavjud emas.",
 
   // ------------------------------------------------------------- rankings
   'rankings.title': 'Reytinglar',

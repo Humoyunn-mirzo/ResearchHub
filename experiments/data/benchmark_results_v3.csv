@@ -1,0 +1,11 @@
+domain,bm25_en_r5,bm25_en_mrr,bm25_uz_r5,bm25_uz_mrr,bm25_overlap,bge_en_r5,bge_en_mrr,bge_uz_r5,bge_uz_mrr,bge_overlap,qwen_en_r5,qwen_en_mrr,qwen_uz_r5,qwen_uz_mrr,qwen_overlap
+Medical Imaging & Cancer AI,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,0.6,1.0,1.0,1.0,1.0,0.0
+Cybersecurity & Malware,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,0.5,0.2
+Natural Language Processing,1.0,1.0,1.0,1.0,0.4,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,1.0,0.6
+Adversarial & Robust ML,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.25,0.0
+Wireless Networks & IoT,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,0.6,1.0,1.0,1.0,1.0,0.4
+Computer Vision & Video,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,0.6,1.0,1.0,1.0,1.0,0.2
+Distributed Systems & Cloud,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.5,0.4,1.0,1.0,1.0,1.0,0.4
+Software Engineering & Logic,1.0,1.0,1.0,0.333,0.4,1.0,1.0,1.0,1.0,0.2,1.0,1.0,1.0,0.5,0.0
+Robotics & Control,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,0.6
+Data Mining & Graphs,1.0,1.0,0.0,0.0,0.0,1.0,0.5,1.0,0.5,0.8,1.0,1.0,1.0,1.0,0.2
